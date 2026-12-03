@@ -1,233 +1,1210 @@
 {
-  "crawled_at": "2026/12/02 14:50",
-  "total": 12,
-  "valid": 10,
-  "anomaly": 2,
+  "crawled_at": "2026/12/03 19:23",
+  "total": 74,
+  "valid": 73,
+  "anomaly": 1,
   "errors": [],
   "data": [
     {
-      "ship": "日正丸",
-      "area": "日立久慈港",
-      "date": "2026/12/02",
+      "ship": "山天丸",
+      "area": "久比里港",
+      "date": "2026/12/03",
       "month": 12,
-      "catch_raw": "ヒラメ 3～13 匹  0.5～3.2 kg",
+      "catch_raw": "カワハギ 0～7 匹 17～28 cm",
+      "fish_raw": "カワハギ",
+      "fish": [
+        "カワハギ"
+      ],
+      "count_range": {
+        "min": 0,
+        "max": 7,
+        "is_boat": false
+      },
+      "count_avg": 3,
+      "size_cm": {
+        "min": 17,
+        "max": 28
+      },
+      "weight_kg": null,
+      "point_place": "鴨居沖",
+      "point_depth": "20～30m",
+      "trip_no": 1,
+      "trip_comment": "他にカサゴ・トラギス。",
+      "count_raw": "0～7 匹",
+      "size_raw": "17～28 cm",
+      "weight_raw": "",
+      "tokki_raw": "",
+      "point_raw": "鴨居沖水深20～30m",
+      "suion_raw": "16℃",
+      "suishoku_raw": "薄濁り",
+      "color_raw": "【水色】薄濁り 【水温】16℃",
+      "kanso_raw": "他にカサゴ・トラギス。",
+      "anomaly": false
+    },
+    {
+      "ship": "巳之助丸",
+      "area": "久比里港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "カワハギ 1～18 匹 16～29 cm",
+      "fish_raw": "カワハギ",
+      "fish": [
+        "カワハギ"
+      ],
+      "count_range": {
+        "min": 1,
+        "max": 18,
+        "is_boat": false
+      },
+      "count_avg": 9,
+      "size_cm": {
+        "min": 16,
+        "max": 29
+      },
+      "weight_kg": null,
+      "point_place": "鴨居沖～竹岡沖",
+      "point_depth": "15～30m",
+      "trip_no": 1,
+      "trip_comment": "日中船・乗合・2隻の釣果。2番手17匹。他にウマヅラハギ・カサゴ・ホウボウ。",
+      "count_raw": "1～18 匹",
+      "size_raw": "16～29 cm",
+      "weight_raw": "",
+      "tokki_raw": "",
+      "point_raw": "鴨居沖～竹岡沖水深15～30m",
+      "suion_raw": "16～19℃",
+      "suishoku_raw": "薄濁り",
+      "color_raw": "【水色】薄濁り 【水温】16～19℃",
+      "kanso_raw": "日中船・乗合・2隻の釣果。2番手17匹。他にウマヅラハギ・カサゴ・ホウボウ。",
+      "anomaly": false
+    },
+    {
+      "ship": "巳之助丸",
+      "area": "久比里港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "アマダイ 1～6 匹 25～42 cm",
+      "fish_raw": "アマダイ",
+      "fish": [
+        "アマダイ"
+      ],
+      "count_range": {
+        "min": 1,
+        "max": 6,
+        "is_boat": false
+      },
+      "count_avg": 3,
+      "size_cm": {
+        "min": 25,
+        "max": 42
+      },
+      "weight_kg": null,
+      "point_place": "剣崎沖",
+      "point_depth": "80～105m",
+      "trip_no": 2,
+      "trip_comment": "日中船の釣果。全員ゲットでした。他にホウボウ・ヒメコダイ・イトヨリ・キダイ。",
+      "count_raw": "1～6 匹",
+      "size_raw": "25～42 cm",
+      "weight_raw": "",
+      "tokki_raw": "",
+      "point_raw": "剣崎沖水深80～105m",
+      "suion_raw": "16～19℃",
+      "suishoku_raw": "薄濁り",
+      "color_raw": "【水色】薄濁り 【水温】16～19℃",
+      "kanso_raw": "日中船の釣果。全員ゲットでした。他にホウボウ・ヒメコダイ・イトヨリ・キダイ。",
+      "anomaly": false
+    },
+    {
+      "ship": "平作丸",
+      "area": "久里浜港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "イシダイ 4～9 匹 25～50 cm",
+      "fish_raw": "イシダイ",
+      "fish": [
+        "イシダイ"
+      ],
+      "count_range": {
+        "min": 4,
+        "max": 9,
+        "is_boat": false
+      },
+      "count_avg": 6,
+      "size_cm": {
+        "min": 25,
+        "max": 50
+      },
+      "weight_kg": null,
+      "point_place": "久里浜沖",
+      "point_depth": "40m",
+      "trip_no": 1,
+      "trip_comment": "五目船。久里浜沖を狙い、朝一からポツポツとイシダイが釣れ出し、昼頃まで五目でマダイ・クロダイ・ワラサ・イサキ・カワハギ・ウマヅラハギ・ウスバハギ・ヒラソウダと魚種多彩で絶好調でした。",
+      "count_raw": "4～9 匹",
+      "size_raw": "25～50 cm",
+      "weight_raw": "",
+      "tokki_raw": "",
+      "point_raw": "久里浜沖水深40m",
+      "color_raw": "【波】やや高い",
+      "kanso_raw": "五目船。久里浜沖を狙い、朝一からポツポツとイシダイが釣れ出し、昼頃まで五目でマダイ・クロダイ・ワラサ・イサキ・カワハギ・ウマヅラハギ・ウスバハギ・ヒラソウダと魚種多彩で絶好調でした。",
+      "anomaly": false
+    },
+    {
+      "ship": "平作丸",
+      "area": "久里浜港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "五目 8～15 匹 25～70 cm",
+      "fish_raw": "五目",
+      "fish": [
+        "不明"
+      ],
+      "count_range": {
+        "min": 8,
+        "max": 15,
+        "is_boat": false
+      },
+      "count_avg": 11,
+      "size_cm": {
+        "min": 25,
+        "max": 70
+      },
+      "weight_kg": null,
+      "point_place": null,
+      "point_depth": null,
+      "trip_no": 1,
+      "trip_comment": "五目船。久里浜沖を狙い、朝一からポツポツとイシダイが釣れ出し、昼頃まで五目でマダイ・クロダイ・ワラサ・イサキ・カワハギ・ウマヅラハギ・ウスバハギ・ヒラソウダと魚種多彩で絶好調でした。",
+      "count_raw": "8～15 匹",
+      "size_raw": "25～70 cm",
+      "weight_raw": "",
+      "tokki_raw": "",
+      "point_raw": "",
+      "color_raw": "【波】やや高い",
+      "kanso_raw": "五目船。久里浜沖を狙い、朝一からポツポツとイシダイが釣れ出し、昼頃まで五目でマダイ・クロダイ・ワラサ・イサキ・カワハギ・ウマヅラハギ・ウスバハギ・ヒラソウダと魚種多彩で絶好調でした。",
+      "anomaly": false
+    },
+    {
+      "ship": "不動丸",
+      "area": "勝浦川津港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "スルメイカ 7～39 匹 28～45 cm",
+      "fish_raw": "スルメイカ",
+      "fish": [
+        "スルメイカ"
+      ],
+      "count_range": {
+        "min": 7,
+        "max": 39,
+        "is_boat": false
+      },
+      "count_avg": 23,
+      "size_cm": {
+        "min": 28,
+        "max": 45
+      },
+      "weight_kg": null,
+      "point_place": "勝浦沖",
+      "point_depth": "200m前後",
+      "trip_no": 1,
+      "trip_comment": "潮流れわずかで反応見え、水温も下がり二枚潮気味で活性今ひとつ。",
+      "count_raw": "7～39 匹",
+      "size_raw": "28～45 cm",
+      "weight_raw": "",
+      "tokki_raw": "",
+      "point_raw": "勝浦沖水深200m前後",
+      "color_raw": null,
+      "kanso_raw": "潮流れわずかで反応見え、水温も下がり二枚潮気味で活性今ひとつ。",
+      "anomaly": false
+    },
+    {
+      "ship": "つる丸",
+      "area": "大原港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "ヒラメ",
+      "fish_raw": "ヒラメ",
+      "fish": [
+        "ヒラメ"
+      ],
+      "count_range": null,
+      "count_avg": null,
+      "size_cm": null,
+      "weight_kg": null,
+      "point_place": null,
+      "point_depth": null,
+      "trip_no": 1,
+      "trip_comment": "船長頑張りました!沖のポイントでマハタ、キントキ、ワラサ交じり結構釣れたみたいです!!",
+      "count_raw": "",
+      "size_raw": "",
+      "weight_raw": "",
+      "tokki_raw": "",
+      "point_raw": "",
+      "color_raw": null,
+      "kanso_raw": "船長頑張りました!沖のポイントでマハタ、キントキ、ワラサ交じり結構釣れたみたいです!!",
+      "anomaly": false
+    },
+    {
+      "ship": "つる丸",
+      "area": "大原港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "マハタ",
+      "fish_raw": "マハタ",
+      "fish": [
+        "マハタ"
+      ],
+      "count_range": null,
+      "count_avg": null,
+      "size_cm": null,
+      "weight_kg": null,
+      "point_place": null,
+      "point_depth": null,
+      "trip_no": 1,
+      "trip_comment": "船長頑張りました!沖のポイントでマハタ、キントキ、ワラサ交じり結構釣れたみたいです!!",
+      "count_raw": "",
+      "size_raw": "",
+      "weight_raw": "",
+      "tokki_raw": "",
+      "point_raw": "",
+      "color_raw": null,
+      "kanso_raw": "船長頑張りました!沖のポイントでマハタ、キントキ、ワラサ交じり結構釣れたみたいです!!",
+      "anomaly": false
+    },
+    {
+      "ship": "つる丸",
+      "area": "大原港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "キントキ",
+      "fish_raw": "キントキ",
+      "fish": [
+        "キントキ"
+      ],
+      "count_range": null,
+      "count_avg": null,
+      "size_cm": null,
+      "weight_kg": null,
+      "point_place": null,
+      "point_depth": null,
+      "trip_no": 1,
+      "trip_comment": "船長頑張りました!沖のポイントでマハタ、キントキ、ワラサ交じり結構釣れたみたいです!!",
+      "count_raw": "",
+      "size_raw": "",
+      "weight_raw": "",
+      "tokki_raw": "",
+      "point_raw": "",
+      "color_raw": null,
+      "kanso_raw": "船長頑張りました!沖のポイントでマハタ、キントキ、ワラサ交じり結構釣れたみたいです!!",
+      "anomaly": false
+    },
+    {
+      "ship": "つる丸",
+      "area": "大原港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "ワラサ",
+      "fish_raw": "ワラサ",
+      "fish": [
+        "ワラサ"
+      ],
+      "count_range": null,
+      "count_avg": null,
+      "size_cm": null,
+      "weight_kg": null,
+      "point_place": null,
+      "point_depth": null,
+      "trip_no": 1,
+      "trip_comment": "船長頑張りました!沖のポイントでマハタ、キントキ、ワラサ交じり結構釣れたみたいです!!",
+      "count_raw": "",
+      "size_raw": "",
+      "weight_raw": "",
+      "tokki_raw": "",
+      "point_raw": "",
+      "color_raw": null,
+      "kanso_raw": "船長頑張りました!沖のポイントでマハタ、キントキ、ワラサ交じり結構釣れたみたいです!!",
+      "anomaly": false
+    },
+    {
+      "ship": "敷嶋丸",
+      "area": "大原港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "フグ 9～26 匹 14～35 cm",
+      "fish_raw": "フグ",
+      "fish": [
+        "フグ"
+      ],
+      "count_range": {
+        "min": 9,
+        "max": 26,
+        "is_boat": false
+      },
+      "count_avg": 17,
+      "size_cm": {
+        "min": 14,
+        "max": 35
+      },
+      "weight_kg": null,
+      "point_place": "太東沖",
+      "point_depth": "5m",
+      "trip_no": 1,
+      "trip_comment": null,
+      "count_raw": "9～26 匹",
+      "size_raw": "14～35 cm",
+      "weight_raw": "",
+      "tokki_raw": "",
+      "point_raw": "太東沖水深5m",
+      "suion_raw": "16℃",
+      "suishoku_raw": "",
+      "color_raw": "【水温】16℃",
+      "kanso_raw": "",
+      "anomaly": false
+    },
+    {
+      "ship": "第三松栄丸",
+      "area": "大原港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "ヒラメ 0～3 匹  0.6～4.65 kg",
       "fish_raw": "ヒラメ",
       "fish": [
         "ヒラメ"
       ],
       "count_range": {
-        "min": 3,
-        "max": 13,
+        "min": 0,
+        "max": 3,
         "is_boat": false
       },
-      "count_avg": 8,
+      "count_avg": 1,
       "size_cm": null,
       "weight_kg": {
-        "min": 0.5,
-        "max": 3.2
+        "min": 0.6,
+        "max": 4.65
       },
-      "point_place": null,
-      "point_depth": "10～30m",
+      "point_place": "大原沖",
+      "point_depth": "15～20m",
       "trip_no": 1,
-      "trip_comment": "本日もヒラメ船!解禁日2日目!!本日もオデコ無し!!良型ヒラメ複数ゲット!!最大3.2kg、2.7kg、2.2kg2匹、2.1kg、2kgゲット!1kgオーバーも複数ゲット!10匹超えが複数名!!今年のヒラメも期待大!!",
-      "count_raw": "3～13 匹",
+      "trip_comment": "スタート直後!反応の中でバタバタと6人にアタリあるも…バラシあり3匹…50%。スタートダッシュ失敗…。その後～移動繰り返し、良いポイントに入ると大ビラメ交じりに釣れました!!今日もまたまた女性陣の活躍!紅一点のご婦人は男性陣を差しおいて4.65kgの大ビラメGET!!素晴らしぃ～!良かったね!!今季の釣行は女性陣が鍵を握るのでは!?他にアラ・キジハタ・カサゴ。",
+      "count_raw": "0～3 匹",
       "size_raw": "",
-      "weight_raw": "0.5～3.2 kg",
+      "weight_raw": "0.6～4.65 kg",
       "tokki_raw": "",
-      "point_raw": "水深10～30m",
-      "suion_raw": "15.9～16.9℃",
-      "suishoku_raw": "",
-      "color_raw": "【水温】15.9～16.9℃",
-      "kanso_raw": "本日もヒラメ船!解禁日2日目!!本日もオデコ無し!!良型ヒラメ複数ゲット!!最大3.2kg、2.7kg、2.2kg2匹、2.1kg、2kgゲット!1kgオーバーも複数ゲット!10匹超えが複数名!!今年のヒラメも期待大!!",
-      "anomaly": true
-    },
-    {
-      "ship": "佐衛美丸",
-      "area": "洲崎港",
-      "date": "2026/12/02",
-      "month": 12,
-      "catch_raw": "アオリイカ 6～13 匹  0.4～1.8 kg",
-      "fish_raw": "アオリイカ",
-      "fish": [
-        "アオリイカ"
-      ],
-      "count_range": {
-        "min": 6,
-        "max": 13,
-        "is_boat": false
-      },
-      "count_avg": 9,
-      "size_cm": null,
-      "weight_kg": {
-        "min": 0.4,
-        "max": 1.8
-      },
-      "point_place": "洲崎沖",
-      "point_depth": "20～30m",
-      "trip_no": 1,
-      "trip_comment": "午前アオリイカ(ティップラン)。2番手12匹。適度に流れ2点、3点や全員乗ったりで、まずまずでほとんどが1kgオーバーでした。",
-      "count_raw": "6～13 匹",
-      "size_raw": "",
-      "weight_raw": "0.4～1.8 kg",
-      "tokki_raw": "",
-      "point_raw": "洲崎沖水深20～30m",
-      "suion_raw": "17.5℃",
-      "suishoku_raw": "",
-      "color_raw": "【水温】17.5℃",
-      "kanso_raw": "午前アオリイカ(ティップラン)。2番手12匹。適度に流れ2点、3点や全員乗ったりで、まずまずでほとんどが1kgオーバーでした。",
+      "point_raw": "大原沖水深15～20m",
+      "color_raw": null,
+      "kanso_raw": "スタート直後!反応の中でバタバタと6人にアタリあるも…バラシあり3匹…50%。スタートダッシュ失敗…。その後～移動繰り返し、良いポイントに入ると大ビラメ交じりに釣れました!!今日もまたまた女性陣の活躍!紅一点のご婦人は男性陣を差しおいて4.65kgの大ビラメGET!!素晴らしぃ～!良かったね!!今季の釣行は女性陣が鍵を握るのでは!?他にアラ・キジハタ・カサゴ。",
       "anomaly": false
     },
     {
-      "ship": "新修丸",
-      "area": "金沢八景",
-      "date": "2026/12/02",
+      "ship": "庄治郎丸",
+      "area": "平塚港",
+      "date": "2026/12/03",
       "month": 12,
-      "catch_raw": "ショートカサゴ 15～69 匹 13～27 cm",
-      "fish_raw": "ショートカサゴ",
+      "catch_raw": "アジ 10～13 匹 26～35 cm",
+      "fish_raw": "アジ",
       "fish": [
-        "カサゴ"
+        "アジ"
       ],
       "count_range": {
-        "min": 15,
-        "max": 69,
+        "min": 10,
+        "max": 13,
         "is_boat": false
       },
-      "count_avg": 42,
+      "count_avg": 11,
       "size_cm": {
-        "min": 13,
-        "max": 27
+        "min": 26,
+        "max": 35
       },
       "weight_kg": null,
-      "point_place": "猿島沖",
-      "point_depth": "20～30m",
+      "point_place": null,
+      "point_depth": null,
       "trip_no": 1,
-      "trip_comment": "中型主体に良型も釣れ、2番手66匹。",
-      "count_raw": "15～69 匹",
-      "size_raw": "13～27 cm",
+      "trip_comment": "LT五目。他にイトヨリ。",
+      "count_raw": "10～13 匹",
+      "size_raw": "26～35 cm",
       "weight_raw": "",
       "tokki_raw": "",
-      "point_raw": "猿島沖水深20～30m",
+      "point_raw": "",
       "color_raw": null,
-      "kanso_raw": "中型主体に良型も釣れ、2番手66匹。",
+      "kanso_raw": "LT五目。他にイトヨリ。",
       "anomaly": false
     },
     {
-      "ship": "幸丸",
-      "area": "飯岡港",
-      "date": "2026/12/02",
+      "ship": "庄治郎丸",
+      "area": "平塚港",
+      "date": "2026/12/03",
       "month": 12,
-      "catch_raw": "マダイ 3～14 匹  0.3～1.5 kg",
-      "fish_raw": "マダイ",
+      "catch_raw": "クロダイ   0.75  kg",
+      "fish_raw": "クロダイ",
       "fish": [
-        "マダイ"
+        "クロダイ"
+      ],
+      "count_range": null,
+      "count_avg": null,
+      "size_cm": null,
+      "weight_kg": {
+        "min": 0.75,
+        "max": 0.75
+      },
+      "point_place": null,
+      "point_depth": null,
+      "trip_no": 1,
+      "trip_comment": "LT五目。他にイトヨリ。",
+      "count_raw": "",
+      "size_raw": "",
+      "weight_raw": "0.75  kg",
+      "tokki_raw": "",
+      "point_raw": "",
+      "color_raw": null,
+      "kanso_raw": "LT五目。他にイトヨリ。",
+      "anomaly": false
+    },
+    {
+      "ship": "庄治郎丸",
+      "area": "平塚港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "ヘダイ   1.3  kg",
+      "fish_raw": "ヘダイ",
+      "fish": [
+        "不明"
+      ],
+      "count_range": null,
+      "count_avg": null,
+      "size_cm": null,
+      "weight_kg": {
+        "min": 1.3,
+        "max": 1.3
+      },
+      "point_place": null,
+      "point_depth": null,
+      "trip_no": 1,
+      "trip_comment": "LT五目。他にイトヨリ。",
+      "count_raw": "",
+      "size_raw": "",
+      "weight_raw": "1.3  kg",
+      "tokki_raw": "",
+      "point_raw": "",
+      "color_raw": null,
+      "kanso_raw": "LT五目。他にイトヨリ。",
+      "anomaly": false
+    },
+    {
+      "ship": "庄治郎丸",
+      "area": "平塚港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "アマダイ 0～2 匹",
+      "fish_raw": "アマダイ",
+      "fish": [
+        "アマダイ"
       ],
       "count_range": {
-        "min": 3,
+        "min": 0,
+        "max": 2,
+        "is_boat": false
+      },
+      "count_avg": 1,
+      "size_cm": null,
+      "weight_kg": null,
+      "point_place": null,
+      "point_depth": null,
+      "trip_no": 1,
+      "trip_comment": "LT五目。他にイトヨリ。",
+      "count_raw": "0～2 匹",
+      "size_raw": "",
+      "weight_raw": "",
+      "tokki_raw": "",
+      "point_raw": "",
+      "color_raw": null,
+      "kanso_raw": "LT五目。他にイトヨリ。",
+      "anomaly": false
+    },
+    {
+      "ship": "庄治郎丸",
+      "area": "平塚港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "タチウオ 5～14 匹 70～100 cm",
+      "fish_raw": "タチウオ",
+      "fish": [
+        "タチウオ"
+      ],
+      "count_range": {
+        "min": 5,
         "max": 14,
         "is_boat": false
       },
-      "count_avg": 8,
-      "size_cm": null,
-      "weight_kg": {
-        "min": 0.3,
-        "max": 1.5
+      "count_avg": 9,
+      "size_cm": {
+        "min": 70,
+        "max": 100
       },
+      "weight_kg": null,
       "point_place": null,
-      "point_depth": "20m",
-      "trip_no": 1,
-      "trip_comment": "午前の釣果。他にイナダ・カサゴ・カンダイ・サバ・ハナダイ・ヒラメ。朝マヅメ食い渋めでしたが、徐々に良くなってきました。ゲスト多めでお土産になりました。",
-      "count_raw": "3～14 匹",
-      "size_raw": "",
-      "weight_raw": "0.3～1.5 kg",
-      "tokki_raw": "",
-      "point_raw": "水深20m",
-      "suion_raw": "17.3～18.8℃",
-      "suishoku_raw": "",
-      "color_raw": "【水温】17.3～18.8℃",
-      "kanso_raw": "午前の釣果。他にイナダ・カサゴ・カンダイ・サバ・ハナダイ・ヒラメ。朝マヅメ食い渋めでしたが、徐々に良くなってきました。ゲスト多めでお土産になりました。",
+      "point_depth": null,
+      "trip_no": 2,
+      "trip_comment": "ルアー35匹は2人。",
+      "count_raw": "5～14 匹",
+      "size_raw": "70～100 cm",
+      "weight_raw": "",
+      "tokki_raw": "指2.5～4本　エサ",
+      "point_raw": "",
+      "color_raw": null,
+      "kanso_raw": "ルアー35匹は2人。",
       "anomaly": false
     },
     {
-      "ship": "幸丸",
-      "area": "飯岡港",
-      "date": "2026/12/02",
+      "ship": "庄治郎丸",
+      "area": "平塚港",
+      "date": "2026/12/03",
       "month": 12,
-      "catch_raw": "マダイ 1～9 匹  0.3～1 kg",
+      "catch_raw": "タチウオ 15～35 匹 70～124 cm",
+      "fish_raw": "タチウオ",
+      "fish": [
+        "タチウオ"
+      ],
+      "count_range": {
+        "min": 15,
+        "max": 35,
+        "is_boat": false
+      },
+      "count_avg": 25,
+      "size_cm": {
+        "min": 70,
+        "max": 124
+      },
+      "weight_kg": null,
+      "point_place": null,
+      "point_depth": null,
+      "trip_no": 2,
+      "trip_comment": "ルアー35匹は2人。",
+      "count_raw": "15～35 匹",
+      "size_raw": "70～124 cm",
+      "weight_raw": "",
+      "tokki_raw": "指2.5～5本　ルアー",
+      "point_raw": "",
+      "color_raw": null,
+      "kanso_raw": "ルアー35匹は2人。",
+      "anomaly": false
+    },
+    {
+      "ship": "庄治郎丸",
+      "area": "平塚港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "アマダイ 0～8 匹 20～39 cm",
+      "fish_raw": "アマダイ",
+      "fish": [
+        "アマダイ"
+      ],
+      "count_range": {
+        "min": 0,
+        "max": 8,
+        "is_boat": false
+      },
+      "count_avg": 4,
+      "size_cm": {
+        "min": 20,
+        "max": 39
+      },
+      "weight_kg": null,
+      "point_place": null,
+      "point_depth": null,
+      "trip_no": 3,
+      "trip_comment": "他にイトヨリ・アカボラ・オニカサゴ・キダイ。",
+      "count_raw": "0～8 匹",
+      "size_raw": "20～39 cm",
+      "weight_raw": "",
+      "tokki_raw": "",
+      "point_raw": "",
+      "color_raw": null,
+      "kanso_raw": "他にイトヨリ・アカボラ・オニカサゴ・キダイ。",
+      "anomaly": false
+    },
+    {
+      "ship": "伊達丸",
+      "area": "御前崎港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "マダイ",
+      "fish_raw": "マダイ",
+      "fish": [
+        "マダイ"
+      ],
+      "count_range": null,
+      "count_avg": null,
+      "size_cm": null,
+      "weight_kg": null,
+      "point_place": null,
+      "point_depth": null,
+      "trip_no": 1,
+      "trip_comment": "大マダイを求めて。昨日同様に潮に動き無し。異常なし状態だったが、反応うちするとたまにアタリあり、釣りはじめてのお客様たちもいたのでこの状況はちょっと厳しいよね…。しかし見事に良型のマダイをキャッチしてくれたお客様もいました!!",
+      "count_raw": "",
+      "size_raw": "",
+      "weight_raw": "",
+      "tokki_raw": "",
+      "point_raw": "",
+      "color_raw": null,
+      "kanso_raw": "大マダイを求めて。昨日同様に潮に動き無し。異常なし状態だったが、反応うちするとたまにアタリあり、釣りはじめてのお客様たちもいたのでこの状況はちょっと厳しいよね…。しかし見事に良型のマダイをキャッチしてくれたお客様もいました!!",
+      "anomaly": false
+    },
+    {
+      "ship": "博栄丸",
+      "area": "御前崎港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "ヤリイカ ～80 匹",
+      "fish_raw": "ヤリイカ",
+      "fish": [
+        "ヤリイカ"
+      ],
+      "count_range": {
+        "min": 80,
+        "max": 80,
+        "is_boat": false
+      },
+      "count_avg": 80,
+      "size_cm": null,
+      "weight_kg": null,
+      "point_place": null,
+      "point_depth": null,
+      "trip_no": 1,
+      "trip_comment": "小中大サイズ。上は70～80匹。群れがよくでて調子良い日が続きました。",
+      "count_raw": "～80 匹",
+      "size_raw": "",
+      "weight_raw": "",
+      "tokki_raw": "",
+      "point_raw": "",
+      "color_raw": null,
+      "kanso_raw": "小中大サイズ。上は70～80匹。群れがよくでて調子良い日が続きました。",
+      "anomaly": false
+    },
+    {
+      "ship": "明広丸",
+      "area": "御宿岩和田港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "ヒラメ 0～2 匹 船中 7匹  0.8～2.8 kg",
+      "fish_raw": "ヒラメ",
+      "fish": [
+        "ヒラメ"
+      ],
+      "count_range": {
+        "min": 0,
+        "max": 2,
+        "is_boat": true
+      },
+      "count_avg": 1,
+      "size_cm": null,
+      "weight_kg": {
+        "min": 0.8,
+        "max": 2.8
+      },
+      "point_place": "岩和田港沖～部原沖航程5～12分水深6～15m",
+      "point_depth": null,
+      "trip_no": 1,
+      "trip_comment": "午前船の釣果。今日も朝からアジ釣り、岩和田海水浴場沖から反応全くありませんでした。岩和田港沖からあっちこっち移動しながら、部原沖でアジの反応濃くありポツポツと釣れました。岩和田海水浴場沖にカマス狙いで戻ってみたところ反応濃くありカマスが交じりました。お土産にもなりました。ヒラメ狙いに切り替えて、岩和田港沖からアジの反応濃くあったが潮全く流れず、風も無風で流れず、喰いも渋くポツンポツンとアタリがある程度で苦戦しました。中盤も潮全く流れず、風も無風で流れずアタリ少なく苦戦。後半は岩和田海水浴場沖～御宿港沖を移動しながらポツンポツンでした。ヒラメは最大で2.8kgが上がり、2kg前後が中心!ヒラマサの6.8kgとヒラスズキの4kgくらいが交じりました。バラシあり、ハリス切れ2匹!今後も大物大釣りチャンスです!他にスズキ・ワラサ・マアジ・カマス・小サバ。",
+      "count_raw": "0～2 匹 船中 7匹",
+      "size_raw": "",
+      "weight_raw": "0.8～2.8 kg",
+      "tokki_raw": "",
+      "point_raw": "岩和田港沖～部原沖航程5～12分水深6～15m",
+      "suion_raw": "16.5～17.4℃",
+      "suishoku_raw": "",
+      "color_raw": "【水温】16.5～17.4℃",
+      "kanso_raw": "午前船の釣果。今日も朝からアジ釣り、岩和田海水浴場沖から反応全くありませんでした。岩和田港沖からあっちこっち移動しながら、部原沖でアジの反応濃くありポツポツと釣れました。岩和田海水浴場沖にカマス狙いで戻ってみたところ反応濃くありカマスが交じりました。お土産にもなりました。ヒラメ狙いに切り替えて、岩和田港沖からアジの反応濃くあったが潮全く流れず、風も無風で流れず、喰いも渋くポツンポツンとアタリがある程度で苦戦しました。中盤も潮全く流れず、風も無風で流れずアタリ少なく苦戦。後半は岩和田海水浴場沖～御宿港沖を移動しながらポツンポツンでした。ヒラメは最大で2.8kgが上がり、2kg前後が中心!ヒラマサの6.8kgとヒラスズキの4kgくらいが交じりました。バラシあり、ハリス切れ2匹!今後も大物大釣りチャンスです!他にスズキ・ワラサ・マアジ・カマス・小サバ。",
+      "anomaly": false
+    },
+    {
+      "ship": "明広丸",
+      "area": "御宿岩和田港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "ヒラマサ   6.8  kg",
+      "fish_raw": "ヒラマサ",
+      "fish": [
+        "ヒラマサ"
+      ],
+      "count_range": null,
+      "count_avg": null,
+      "size_cm": null,
+      "weight_kg": {
+        "min": 6.8,
+        "max": 6.8
+      },
+      "point_place": null,
+      "point_depth": null,
+      "trip_no": 1,
+      "trip_comment": "午前船の釣果。今日も朝からアジ釣り、岩和田海水浴場沖から反応全くありませんでした。岩和田港沖からあっちこっち移動しながら、部原沖でアジの反応濃くありポツポツと釣れました。岩和田海水浴場沖にカマス狙いで戻ってみたところ反応濃くありカマスが交じりました。お土産にもなりました。ヒラメ狙いに切り替えて、岩和田港沖からアジの反応濃くあったが潮全く流れず、風も無風で流れず、喰いも渋くポツンポツンとアタリがある程度で苦戦しました。中盤も潮全く流れず、風も無風で流れずアタリ少なく苦戦。後半は岩和田海水浴場沖～御宿港沖を移動しながらポツンポツンでした。ヒラメは最大で2.8kgが上がり、2kg前後が中心!ヒラマサの6.8kgとヒラスズキの4kgくらいが交じりました。バラシあり、ハリス切れ2匹!今後も大物大釣りチャンスです!他にスズキ・ワラサ・マアジ・カマス・小サバ。",
+      "count_raw": "",
+      "size_raw": "",
+      "weight_raw": "6.8  kg",
+      "tokki_raw": "",
+      "point_raw": "",
+      "suion_raw": "16.5～17.4℃",
+      "suishoku_raw": "",
+      "color_raw": "【水温】16.5～17.4℃",
+      "kanso_raw": "午前船の釣果。今日も朝からアジ釣り、岩和田海水浴場沖から反応全くありませんでした。岩和田港沖からあっちこっち移動しながら、部原沖でアジの反応濃くありポツポツと釣れました。岩和田海水浴場沖にカマス狙いで戻ってみたところ反応濃くありカマスが交じりました。お土産にもなりました。ヒラメ狙いに切り替えて、岩和田港沖からアジの反応濃くあったが潮全く流れず、風も無風で流れず、喰いも渋くポツンポツンとアタリがある程度で苦戦しました。中盤も潮全く流れず、風も無風で流れずアタリ少なく苦戦。後半は岩和田海水浴場沖～御宿港沖を移動しながらポツンポツンでした。ヒラメは最大で2.8kgが上がり、2kg前後が中心!ヒラマサの6.8kgとヒラスズキの4kgくらいが交じりました。バラシあり、ハリス切れ2匹!今後も大物大釣りチャンスです!他にスズキ・ワラサ・マアジ・カマス・小サバ。",
+      "anomaly": false
+    },
+    {
+      "ship": "明広丸",
+      "area": "御宿岩和田港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "ヒラスズキ",
+      "fish_raw": "ヒラスズキ",
+      "fish": [
+        "シーバス"
+      ],
+      "count_range": null,
+      "count_avg": null,
+      "size_cm": null,
+      "weight_kg": null,
+      "point_place": null,
+      "point_depth": null,
+      "trip_no": 1,
+      "trip_comment": "午前船の釣果。今日も朝からアジ釣り、岩和田海水浴場沖から反応全くありませんでした。岩和田港沖からあっちこっち移動しながら、部原沖でアジの反応濃くありポツポツと釣れました。岩和田海水浴場沖にカマス狙いで戻ってみたところ反応濃くありカマスが交じりました。お土産にもなりました。ヒラメ狙いに切り替えて、岩和田港沖からアジの反応濃くあったが潮全く流れず、風も無風で流れず、喰いも渋くポツンポツンとアタリがある程度で苦戦しました。中盤も潮全く流れず、風も無風で流れずアタリ少なく苦戦。後半は岩和田海水浴場沖～御宿港沖を移動しながらポツンポツンでした。ヒラメは最大で2.8kgが上がり、2kg前後が中心!ヒラマサの6.8kgとヒラスズキの4kgくらいが交じりました。バラシあり、ハリス切れ2匹!今後も大物大釣りチャンスです!他にスズキ・ワラサ・マアジ・カマス・小サバ。",
+      "count_raw": "",
+      "size_raw": "",
+      "weight_raw": "",
+      "tokki_raw": "4kg位",
+      "point_raw": "",
+      "suion_raw": "16.5～17.4℃",
+      "suishoku_raw": "",
+      "color_raw": "【水温】16.5～17.4℃",
+      "kanso_raw": "午前船の釣果。今日も朝からアジ釣り、岩和田海水浴場沖から反応全くありませんでした。岩和田港沖からあっちこっち移動しながら、部原沖でアジの反応濃くありポツポツと釣れました。岩和田海水浴場沖にカマス狙いで戻ってみたところ反応濃くありカマスが交じりました。お土産にもなりました。ヒラメ狙いに切り替えて、岩和田港沖からアジの反応濃くあったが潮全く流れず、風も無風で流れず、喰いも渋くポツンポツンとアタリがある程度で苦戦しました。中盤も潮全く流れず、風も無風で流れずアタリ少なく苦戦。後半は岩和田海水浴場沖～御宿港沖を移動しながらポツンポツンでした。ヒラメは最大で2.8kgが上がり、2kg前後が中心!ヒラマサの6.8kgとヒラスズキの4kgくらいが交じりました。バラシあり、ハリス切れ2匹!今後も大物大釣りチャンスです!他にスズキ・ワラサ・マアジ・カマス・小サバ。",
+      "anomaly": false
+    },
+    {
+      "ship": "弘漁丸",
+      "area": "日立久慈港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "ヒラメ 1～6 匹  0.4～3.4 kg",
+      "fish_raw": "ヒラメ",
+      "fish": [
+        "ヒラメ"
+      ],
+      "count_range": {
+        "min": 1,
+        "max": 6,
+        "is_boat": false
+      },
+      "count_avg": 3,
+      "size_cm": null,
+      "weight_kg": {
+        "min": 0.4,
+        "max": 3.4
+      },
+      "point_place": null,
+      "point_depth": null,
+      "trip_no": 1,
+      "trip_comment": null,
+      "count_raw": "1～6 匹",
+      "size_raw": "",
+      "weight_raw": "0.4～3.4 kg",
+      "tokki_raw": "",
+      "point_raw": "",
+      "color_raw": null,
+      "kanso_raw": "",
+      "anomaly": false
+    },
+    {
+      "ship": "弘漁丸",
+      "area": "日立久慈港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "マダイ 0～12 匹  0.3～1 kg",
       "fish_raw": "マダイ",
       "fish": [
         "マダイ"
       ],
       "count_range": {
-        "min": 1,
-        "max": 9,
+        "min": 0,
+        "max": 12,
         "is_boat": false
       },
-      "count_avg": 5,
+      "count_avg": 6,
       "size_cm": null,
       "weight_kg": {
         "min": 0.3,
         "max": 1.0
       },
       "point_place": null,
-      "point_depth": "25m",
+      "point_depth": null,
       "trip_no": 2,
-      "trip_comment": "午前の釣果。他にイシダイ・イナダ・ウマヅラハギ・カサゴ・ガンゾウビラメ・ハナダイ・フグ・マハタ。本日は昨日のシケの影響か極端にアタリ遠く、苦戦しました。海域を変えポイント移動繰り返しましたが、どこも型見る程度で良い群れにはアタれませんでした。それでもオデコはなく全員本命GETでき、お土産になりました。",
-      "count_raw": "1～9 匹",
+      "trip_comment": null,
+      "count_raw": "0～12 匹",
       "size_raw": "",
       "weight_raw": "0.3～1 kg",
       "tokki_raw": "",
-      "point_raw": "水深25m",
-      "suion_raw": "17.3～18.8℃",
-      "suishoku_raw": "",
-      "color_raw": "【水温】17.3～18.8℃",
-      "kanso_raw": "午前の釣果。他にイシダイ・イナダ・ウマヅラハギ・カサゴ・ガンゾウビラメ・ハナダイ・フグ・マハタ。本日は昨日のシケの影響か極端にアタリ遠く、苦戦しました。海域を変えポイント移動繰り返しましたが、どこも型見る程度で良い群れにはアタれませんでした。それでもオデコはなく全員本命GETでき、お土産になりました。",
+      "point_raw": "",
+      "color_raw": null,
+      "kanso_raw": "",
       "anomaly": false
     },
     {
-      "ship": "幸丸",
-      "area": "飯岡港",
-      "date": "2026/12/02",
+      "ship": "日正丸",
+      "area": "日立久慈港",
+      "date": "2026/12/03",
       "month": 12,
-      "catch_raw": "ヒラメ 6～12 匹  0.3～2.2 kg",
+      "catch_raw": "ヒラメ 1～6 匹  0.5～2.8 kg",
       "fish_raw": "ヒラメ",
       "fish": [
         "ヒラメ"
       ],
       "count_range": {
-        "min": 6,
-        "max": 12,
+        "min": 1,
+        "max": 6,
         "is_boat": false
       },
-      "count_avg": 9,
+      "count_avg": 3,
+      "size_cm": null,
+      "weight_kg": {
+        "min": 0.5,
+        "max": 2.8
+      },
+      "point_place": null,
+      "point_depth": "10～30m",
+      "trip_no": 1,
+      "trip_comment": "本日もヒラメ船!解禁日3日目!!本日もオデコなし!良型ヒラメ複数ゲット!!最大2.8kg、2.6kg、2.2kgゲット!",
+      "count_raw": "1～6 匹",
+      "size_raw": "",
+      "weight_raw": "0.5～2.8 kg",
+      "tokki_raw": "",
+      "point_raw": "水深10～30m",
+      "suion_raw": "15.9～16.6℃",
+      "suishoku_raw": "",
+      "color_raw": "【水温】15.9～16.6℃",
+      "kanso_raw": "本日もヒラメ船!解禁日3日目!!本日もオデコなし!良型ヒラメ複数ゲット!!最大2.8kg、2.6kg、2.2kgゲット!",
+      "anomaly": false
+    },
+    {
+      "ship": "須原屋",
+      "area": "東葛西",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "ライトアジ 10～80 匹 18～30 cm",
+      "fish_raw": "ライトアジ",
+      "fish": [
+        "アジ"
+      ],
+      "count_range": {
+        "min": 10,
+        "max": 80,
+        "is_boat": false
+      },
+      "count_avg": 45,
+      "size_cm": {
+        "min": 18,
+        "max": 30
+      },
+      "weight_kg": null,
+      "point_place": "横浜沖",
+      "point_depth": "20m",
+      "trip_no": 1,
+      "trip_comment": null,
+      "count_raw": "10～80 匹",
+      "size_raw": "18～30 cm",
+      "weight_raw": "",
+      "tokki_raw": "",
+      "point_raw": "横浜沖水深20m",
+      "color_raw": null,
+      "kanso_raw": "",
+      "anomaly": false
+    },
+    {
+      "ship": "喜平治丸",
+      "area": "松輪間口港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "アオリイカ 0～4 匹  0.3～1.3 kg",
+      "fish_raw": "アオリイカ",
+      "fish": [
+        "アオリイカ"
+      ],
+      "count_range": {
+        "min": 0,
+        "max": 4,
+        "is_boat": false
+      },
+      "count_avg": 2,
       "size_cm": null,
       "weight_kg": {
         "min": 0.3,
-        "max": 2.2
+        "max": 1.3
       },
-      "point_place": null,
-      "point_depth": "30m",
-      "trip_no": 3,
-      "trip_comment": "午前の釣果。他にイナダ・ガンゾウビラメ・ハタ。朝から流れ良くポツポツ上がり、良型交じりでオデコなくお土産になりました。",
-      "count_raw": "6～12 匹",
+      "point_place": "剣崎沖",
+      "point_depth": null,
+      "trip_no": 1,
+      "trip_comment": "ティップラン。剣崎沖です。トップ4匹、2番手3匹がお2人…。0匹はお2人でした。バラシ、チップもあり。1kgオーバーの良いサイズも交じりました。",
+      "count_raw": "0～4 匹",
       "size_raw": "",
-      "weight_raw": "0.3～2.2 kg",
+      "weight_raw": "0.3～1.3 kg",
       "tokki_raw": "",
-      "point_raw": "水深30m",
-      "suion_raw": "17.3～18.8℃",
-      "suishoku_raw": "",
-      "color_raw": "【水温】17.3～18.8℃",
-      "kanso_raw": "午前の釣果。他にイナダ・ガンゾウビラメ・ハタ。朝から流れ良くポツポツ上がり、良型交じりでオデコなくお土産になりました。",
-      "anomaly": true
+      "point_raw": "剣崎沖",
+      "suion_raw": "18.4℃",
+      "suishoku_raw": "薄濁り",
+      "color_raw": "【水色】薄濁り 【水温】18.4℃",
+      "kanso_raw": "ティップラン。剣崎沖です。トップ4匹、2番手3匹がお2人…。0匹はお2人でした。バラシ、チップもあり。1kgオーバーの良いサイズも交じりました。",
+      "anomaly": false
     },
     {
-      "ship": "幸丸",
-      "area": "飯岡港",
-      "date": "2026/12/02",
+      "ship": "喜平治丸",
+      "area": "松輪間口港",
+      "date": "2026/12/03",
       "month": 12,
-      "catch_raw": "ヒラメ 1～7 匹  0.3～2.7 kg",
+      "catch_raw": "コウイカ 0～1 匹",
+      "fish_raw": "コウイカ",
+      "fish": [
+        "スミイカ"
+      ],
+      "count_range": {
+        "min": 0,
+        "max": 1,
+        "is_boat": false
+      },
+      "count_avg": 0,
+      "size_cm": null,
+      "weight_kg": null,
+      "point_place": null,
+      "point_depth": null,
+      "trip_no": 1,
+      "trip_comment": "ティップラン。剣崎沖です。トップ4匹、2番手3匹がお2人…。0匹はお2人でした。バラシ、チップもあり。1kgオーバーの良いサイズも交じりました。",
+      "count_raw": "0～1 匹",
+      "size_raw": "",
+      "weight_raw": "",
+      "tokki_raw": "",
+      "point_raw": "",
+      "suion_raw": "18.4℃",
+      "suishoku_raw": "薄濁り",
+      "color_raw": "【水色】薄濁り 【水温】18.4℃",
+      "kanso_raw": "ティップラン。剣崎沖です。トップ4匹、2番手3匹がお2人…。0匹はお2人でした。バラシ、チップもあり。1kgオーバーの良いサイズも交じりました。",
+      "anomaly": false
+    },
+    {
+      "ship": "喜平治丸",
+      "area": "松輪間口港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "ヤリイカ 6～27 匹 23～45 cm",
+      "fish_raw": "ヤリイカ",
+      "fish": [
+        "ヤリイカ"
+      ],
+      "count_range": {
+        "min": 6,
+        "max": 27,
+        "is_boat": false
+      },
+      "count_avg": 16,
+      "size_cm": {
+        "min": 23,
+        "max": 45
+      },
+      "weight_kg": null,
+      "point_place": "洲の崎沖",
+      "point_depth": "120～160m",
+      "trip_no": 2,
+      "trip_comment": "洲の崎沖です。トップ27匹、2番手23匹…。一桁はおひとりだけで、あとのかたは皆さんツ抜けしました。良いサイズも交じってます。",
+      "count_raw": "6～27 匹",
+      "size_raw": "23～45 cm",
+      "weight_raw": "",
+      "tokki_raw": "",
+      "point_raw": "洲の崎沖水深120～160m",
+      "suion_raw": "18.4℃",
+      "suishoku_raw": "薄濁り",
+      "color_raw": "【水色】薄濁り 【水温】18.4℃",
+      "kanso_raw": "洲の崎沖です。トップ27匹、2番手23匹…。一桁はおひとりだけで、あとのかたは皆さんツ抜けしました。良いサイズも交じってます。",
+      "anomaly": false
+    },
+    {
+      "ship": "喜平治丸",
+      "area": "松輪間口港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "アオリイカ 0～8 匹  0.4～1.2 kg",
+      "fish_raw": "アオリイカ",
+      "fish": [
+        "アオリイカ"
+      ],
+      "count_range": {
+        "min": 0,
+        "max": 8,
+        "is_boat": false
+      },
+      "count_avg": 4,
+      "size_cm": null,
+      "weight_kg": {
+        "min": 0.4,
+        "max": 1.2
+      },
+      "point_place": "剣崎沖",
+      "point_depth": null,
+      "trip_no": 3,
+      "trip_comment": "シャクリ。剣崎沖です。トップ8匹、2番手6匹…。0匹は3人でした。バラシ、チップもあり。良いサイズ多数交じりました。",
+      "count_raw": "0～8 匹",
+      "size_raw": "",
+      "weight_raw": "0.4～1.2 kg",
+      "tokki_raw": "",
+      "point_raw": "剣崎沖",
+      "suion_raw": "18.4℃",
+      "suishoku_raw": "薄濁り",
+      "color_raw": "【水色】薄濁り 【水温】18.4℃",
+      "kanso_raw": "シャクリ。剣崎沖です。トップ8匹、2番手6匹…。0匹は3人でした。バラシ、チップもあり。良いサイズ多数交じりました。",
+      "anomaly": false
+    },
+    {
+      "ship": "長崎屋",
+      "area": "横浜本牧港",
+      "date": "2026/12/03",
+      "month": 12,
+      "is_cancellation": true,
+      "reason_text": "定休日です。 Tweet シェア",
+      "fish": [],
+      "catch_raw": "",
+      "count_range": null,
+      "count_avg": null,
+      "size_cm": null,
+      "weight_kg": null,
+      "point_place": null,
+      "point_depth": null,
+      "anomaly": false
+    },
+    {
+      "ship": "渡辺釣船店",
+      "area": "横浜港･新山下",
+      "date": "2026/12/03",
+      "month": 12,
+      "is_cancellation": true,
+      "reason_text": "定休日。 Tweet シェア",
+      "fish": [],
+      "catch_raw": "",
+      "count_range": null,
+      "count_avg": null,
+      "size_cm": null,
+      "weight_kg": null,
+      "point_place": null,
+      "point_depth": null,
+      "anomaly": false
+    },
+    {
+      "ship": "信栄丸",
+      "area": "波崎港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "ヒラメ 0～6 匹  0.4～3.1 kg",
       "fish_raw": "ヒラメ",
       "fish": [
         "ヒラメ"
+      ],
+      "count_range": {
+        "min": 0,
+        "max": 6,
+        "is_boat": false
+      },
+      "count_avg": 3,
+      "size_cm": null,
+      "weight_kg": {
+        "min": 0.4,
+        "max": 3.1
+      },
+      "point_place": "波崎沖",
+      "point_depth": "10～30m",
+      "trip_no": 1,
+      "trip_comment": "ヒラメ船。終日流れずにポイント釣りになってしまったが、回るポイントはどこも良型交じり良いポイントでは同時に竿が曲がりポチポチと掛かりました。残念ながら型見ずは1名様、上手な方なのですが今日は巡り会えませんでした。",
+      "count_raw": "0～6 匹",
+      "size_raw": "",
+      "weight_raw": "0.4～3.1 kg",
+      "tokki_raw": "",
+      "point_raw": "波崎沖水深10～30m",
+      "suion_raw": "17℃",
+      "suishoku_raw": "",
+      "color_raw": "【水温】17℃",
+      "kanso_raw": "ヒラメ船。終日流れずにポイント釣りになってしまったが、回るポイントはどこも良型交じり良いポイントでは同時に竿が曲がりポチポチと掛かりました。残念ながら型見ずは1名様、上手な方なのですが今日は巡り会えませんでした。",
+      "anomaly": false
+    },
+    {
+      "ship": "信栄丸",
+      "area": "波崎港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "ヒラメ 0～4 匹  0.5～3.3 kg",
+      "fish_raw": "ヒラメ",
+      "fish": [
+        "ヒラメ"
+      ],
+      "count_range": {
+        "min": 0,
+        "max": 4,
+        "is_boat": false
+      },
+      "count_avg": 2,
+      "size_cm": null,
+      "weight_kg": {
+        "min": 0.5,
+        "max": 3.3
+      },
+      "point_place": "波崎沖",
+      "point_depth": "20～30m",
+      "trip_no": 2,
+      "trip_comment": "リレー船。前半ヒラメは潮が流れずでポツリポツリの食いで2名型見ず。数は出なかったが良型でした。タコも潮が流れずで型は出るが後が続かずで数が伸びませんでした。トロリでも流れてくれれば期待。",
+      "count_raw": "0～4 匹",
+      "size_raw": "",
+      "weight_raw": "0.5～3.3 kg",
+      "tokki_raw": "",
+      "point_raw": "波崎沖水深20～30m",
+      "suion_raw": "17℃",
+      "suishoku_raw": "",
+      "color_raw": "【水温】17℃",
+      "kanso_raw": "リレー船。前半ヒラメは潮が流れずでポツリポツリの食いで2名型見ず。数は出なかったが良型でした。タコも潮が流れずで型は出るが後が続かずで数が伸びませんでした。トロリでも流れてくれれば期待。",
+      "anomaly": false
+    },
+    {
+      "ship": "信栄丸",
+      "area": "波崎港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "マダコ 0～2 匹  0.4～4 kg",
+      "fish_raw": "マダコ",
+      "fish": [
+        "マダコ"
+      ],
+      "count_range": {
+        "min": 0,
+        "max": 2,
+        "is_boat": false
+      },
+      "count_avg": 1,
+      "size_cm": null,
+      "weight_kg": {
+        "min": 0.4,
+        "max": 4.0
+      },
+      "point_place": null,
+      "point_depth": null,
+      "trip_no": 2,
+      "trip_comment": "リレー船。前半ヒラメは潮が流れずでポツリポツリの食いで2名型見ず。数は出なかったが良型でした。タコも潮が流れずで型は出るが後が続かずで数が伸びませんでした。トロリでも流れてくれれば期待。",
+      "count_raw": "0～2 匹",
+      "size_raw": "",
+      "weight_raw": "0.4～4 kg",
+      "tokki_raw": "",
+      "point_raw": "",
+      "suion_raw": "17℃",
+      "suishoku_raw": "",
+      "color_raw": "【水温】17℃",
+      "kanso_raw": "リレー船。前半ヒラメは潮が流れずでポツリポツリの食いで2名型見ず。数は出なかったが良型でした。タコも潮が流れずで型は出るが後が続かずで数が伸びませんでした。トロリでも流れてくれれば期待。",
+      "anomaly": false
+    },
+    {
+      "ship": "佐衛美丸",
+      "area": "洲崎港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "アオリイカ 1～7 匹  0.6～1.6 kg",
+      "fish_raw": "アオリイカ",
+      "fish": [
+        "アオリイカ"
       ],
       "count_range": {
         "min": 1,
@@ -237,134 +1214,1127 @@
       "count_avg": 4,
       "size_cm": null,
       "weight_kg": {
-        "min": 0.3,
-        "max": 2.7
+        "min": 0.6,
+        "max": 1.6
       },
-      "point_place": null,
-      "point_depth": "20～50m",
-      "trip_no": 4,
-      "trip_comment": "仕立・午前の釣果。他にイシナギ・オオニベ・カサゴ・メバル。今日は大物チャンス4回、全てハリス切れ!トップ7匹3名、1匹は1名。非常に悔しい1日でしたね…。次回は万全のタックルでお願いします。",
+      "point_place": "洲崎沖",
+      "point_depth": "20～30m",
+      "trip_no": 1,
+      "trip_comment": "午前アオリイカ(ティップラン)・10:00までの釣果。初心者さんいましたが皆さん頑張って、全員型見ることが出来ました!が、風強くなり10:00早上がりでした。",
       "count_raw": "1～7 匹",
       "size_raw": "",
-      "weight_raw": "0.3～2.7 kg",
+      "weight_raw": "0.6～1.6 kg",
       "tokki_raw": "",
-      "point_raw": "水深20～50m",
-      "suion_raw": "17.3～18.8℃",
+      "point_raw": "洲崎沖水深20～30m",
+      "suion_raw": "17.6℃",
       "suishoku_raw": "",
-      "color_raw": "【水温】17.3～18.8℃",
-      "kanso_raw": "仕立・午前の釣果。他にイシナギ・オオニベ・カサゴ・メバル。今日は大物チャンス4回、全てハリス切れ!トップ7匹3名、1匹は1名。非常に悔しい1日でしたね…。次回は万全のタックルでお願いします。",
+      "color_raw": "【水温】17.6℃",
+      "kanso_raw": "午前アオリイカ(ティップラン)・10:00までの釣果。初心者さんいましたが皆さん頑張って、全員型見ることが出来ました!が、風強くなり10:00早上がりでした。",
       "anomaly": false
     },
     {
-      "ship": "幸丸",
-      "area": "飯岡港",
-      "date": "2026/12/02",
+      "ship": "吉久",
+      "area": "浦安",
+      "date": "2026/12/03",
       "month": 12,
-      "catch_raw": "マハタ 0～5 匹 船中 29匹  0.3～3.8 kg",
-      "fish_raw": "マハタ",
+      "catch_raw": "タチウオ 1～8 匹 80～105 cm",
+      "fish_raw": "タチウオ",
       "fish": [
-        "マハタ"
+        "タチウオ"
+      ],
+      "count_range": {
+        "min": 1,
+        "max": 8,
+        "is_boat": false
+      },
+      "count_avg": 4,
+      "size_cm": {
+        "min": 80,
+        "max": 105
+      },
+      "weight_kg": null,
+      "point_place": "湾奥",
+      "point_depth": "25m",
+      "trip_no": 1,
+      "trip_comment": null,
+      "count_raw": "1～8 匹",
+      "size_raw": "80～105 cm",
+      "weight_raw": "",
+      "tokki_raw": "",
+      "point_raw": "湾奥水深25m",
+      "suion_raw": "15.3℃",
+      "suishoku_raw": "薄濁り",
+      "color_raw": "【水色】薄濁り 【水温】15.3℃",
+      "kanso_raw": "",
+      "anomaly": false
+    },
+    {
+      "ship": "吉久",
+      "area": "浦安",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "マダコ 0～3 匹  0.3～0.8 kg",
+      "fish_raw": "マダコ",
+      "fish": [
+        "マダコ"
       ],
       "count_range": {
         "min": 0,
-        "max": 5,
-        "is_boat": true
+        "max": 3,
+        "is_boat": false
       },
-      "count_avg": 2,
+      "count_avg": 1,
+      "size_cm": null,
+      "weight_kg": {
+        "min": 0.3,
+        "max": 0.8
+      },
+      "point_place": "湾内",
+      "point_depth": "10m",
+      "trip_no": 2,
+      "trip_comment": null,
+      "count_raw": "0～3 匹",
+      "size_raw": "",
+      "weight_raw": "0.3～0.8 kg",
+      "tokki_raw": "",
+      "point_raw": "湾内水深10m",
+      "suion_raw": "15.3℃",
+      "suishoku_raw": "薄濁り",
+      "color_raw": "【水色】薄濁り 【水温】15.3℃",
+      "kanso_raw": "",
+      "anomaly": false
+    },
+    {
+      "ship": "吉野屋",
+      "area": "浦安",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "マダコ 0～7 匹  0.3～3.8 kg",
+      "fish_raw": "マダコ",
+      "fish": [
+        "マダコ"
+      ],
+      "count_range": {
+        "min": 0,
+        "max": 7,
+        "is_boat": false
+      },
+      "count_avg": 3,
       "size_cm": null,
       "weight_kg": {
         "min": 0.3,
         "max": 3.8
       },
-      "point_place": null,
-      "point_depth": "40m",
-      "trip_no": 5,
-      "trip_comment": "午前・14人の釣果。他にカサゴ・カンパチ・キントキ・ヒラメ。本日はMax3.8kg、2kgクラスが多数釣れ、14名で計29匹をゲット!しかし、大風に加えてウネリも高く、魚の活性が上がらずなかなか苦戦しました。ビッグヒットも何度かありましたが、ハリス切れやすっぽ抜け、タナ切れなどで、惜しくもキャッチには至りませんでした。",
-      "count_raw": "0～5 匹 船中 29匹",
+      "point_place": "横浜沖",
+      "point_depth": "10～15m",
+      "trip_no": 1,
+      "trip_comment": null,
+      "count_raw": "0～7 匹",
       "size_raw": "",
       "weight_raw": "0.3～3.8 kg",
       "tokki_raw": "",
-      "point_raw": "水深40m",
-      "suion_raw": "17.3～18.8℃",
-      "suishoku_raw": "",
-      "color_raw": "【水温】17.3～18.8℃",
-      "kanso_raw": "午前・14人の釣果。他にカサゴ・カンパチ・キントキ・ヒラメ。本日はMax3.8kg、2kgクラスが多数釣れ、14名で計29匹をゲット!しかし、大風に加えてウネリも高く、魚の活性が上がらずなかなか苦戦しました。ビッグヒットも何度かありましたが、ハリス切れやすっぽ抜け、タナ切れなどで、惜しくもキャッチには至りませんでした。",
+      "point_raw": "横浜沖水深10～15m",
+      "color_raw": null,
+      "kanso_raw": "",
       "anomaly": false
     },
     {
-      "ship": "梅花丸",
-      "area": "飯岡港",
-      "date": "2026/12/02",
+      "ship": "吉野屋",
+      "area": "浦安",
+      "date": "2026/12/03",
       "month": 12,
-      "catch_raw": "マダイ 1～13 匹  0.3～0.8 kg",
+      "catch_raw": "LTアジ 53～100 匹 15～25 cm",
+      "fish_raw": "LTアジ",
+      "fish": [
+        "アジ"
+      ],
+      "count_range": {
+        "min": 53,
+        "max": 100,
+        "is_boat": false
+      },
+      "count_avg": 76,
+      "size_cm": {
+        "min": 15,
+        "max": 25
+      },
+      "weight_kg": null,
+      "point_place": "横浜沖",
+      "point_depth": "20m",
+      "trip_no": 2,
+      "trip_comment": null,
+      "count_raw": "53～100 匹",
+      "size_raw": "15～25 cm",
+      "weight_raw": "",
+      "tokki_raw": "",
+      "point_raw": "横浜沖水深20m",
+      "color_raw": null,
+      "kanso_raw": "",
+      "anomaly": false
+    },
+    {
+      "ship": "吉野屋",
+      "area": "浦安",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "ビシアジ 20～50 匹 20～46 cm",
+      "fish_raw": "ビシアジ",
+      "fish": [
+        "ビシアジ"
+      ],
+      "count_range": {
+        "min": 20,
+        "max": 50,
+        "is_boat": false
+      },
+      "count_avg": 35,
+      "size_cm": {
+        "min": 20,
+        "max": 46
+      },
+      "weight_kg": null,
+      "point_place": "横須賀沖",
+      "point_depth": "40～50m",
+      "trip_no": 3,
+      "trip_comment": null,
+      "count_raw": "20～50 匹",
+      "size_raw": "20～46 cm",
+      "weight_raw": "",
+      "tokki_raw": "",
+      "point_raw": "横須賀沖水深40～50m",
+      "color_raw": null,
+      "kanso_raw": "",
+      "anomaly": false
+    },
+    {
+      "ship": "吉野屋",
+      "area": "浦安",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "フグ 2～12 匹 16～38 cm",
+      "fish_raw": "フグ",
+      "fish": [
+        "フグ"
+      ],
+      "count_range": {
+        "min": 2,
+        "max": 12,
+        "is_boat": false
+      },
+      "count_avg": 7,
+      "size_cm": {
+        "min": 16,
+        "max": 38
+      },
+      "weight_kg": null,
+      "point_place": "大貫沖",
+      "point_depth": "15m",
+      "trip_no": 4,
+      "trip_comment": null,
+      "count_raw": "2～12 匹",
+      "size_raw": "16～38 cm",
+      "weight_raw": "",
+      "tokki_raw": "",
+      "point_raw": "大貫沖水深15m",
+      "color_raw": null,
+      "kanso_raw": "",
+      "anomaly": false
+    },
+    {
+      "ship": "吉野屋",
+      "area": "浦安",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "カワハギ 0～19 匹 15～26 cm",
+      "fish_raw": "カワハギ",
+      "fish": [
+        "カワハギ"
+      ],
+      "count_range": {
+        "min": 0,
+        "max": 19,
+        "is_boat": false
+      },
+      "count_avg": 9,
+      "size_cm": {
+        "min": 15,
+        "max": 26
+      },
+      "weight_kg": null,
+      "point_place": "竹岡沖",
+      "point_depth": "20～30m",
+      "trip_no": 5,
+      "trip_comment": null,
+      "count_raw": "0～19 匹",
+      "size_raw": "15～26 cm",
+      "weight_raw": "",
+      "tokki_raw": "",
+      "point_raw": "竹岡沖水深20～30m",
+      "color_raw": null,
+      "kanso_raw": "",
+      "anomaly": false
+    },
+    {
+      "ship": "吉野屋",
+      "area": "浦安",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "タチウオ 1～5 匹 80～100 cm",
+      "fish_raw": "タチウオ",
+      "fish": [
+        "タチウオ"
+      ],
+      "count_range": {
+        "min": 1,
+        "max": 5,
+        "is_boat": false
+      },
+      "count_avg": 3,
+      "size_cm": {
+        "min": 80,
+        "max": 100
+      },
+      "weight_kg": null,
+      "point_place": "川崎沖",
+      "point_depth": "30m",
+      "trip_no": 6,
+      "trip_comment": null,
+      "count_raw": "1～5 匹",
+      "size_raw": "80～100 cm",
+      "weight_raw": "",
+      "tokki_raw": "",
+      "point_raw": "川崎沖水深30m",
+      "color_raw": null,
+      "kanso_raw": "",
+      "anomaly": false
+    },
+    {
+      "ship": "かめだや",
+      "area": "羽田",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "シロギス 10～50 匹 14～22 cm",
+      "fish_raw": "シロギス",
+      "fish": [
+        "シロギス"
+      ],
+      "count_range": {
+        "min": 10,
+        "max": 50,
+        "is_boat": false
+      },
+      "count_avg": 30,
+      "size_cm": {
+        "min": 14,
+        "max": 22
+      },
+      "weight_kg": null,
+      "point_place": "木更津沖",
+      "point_depth": "15～20m",
+      "trip_no": 1,
+      "trip_comment": "午後から南西風強くなり苦戦。",
+      "count_raw": "10～50 匹",
+      "size_raw": "14～22 cm",
+      "weight_raw": "",
+      "tokki_raw": "",
+      "point_raw": "木更津沖水深15～20m",
+      "color_raw": null,
+      "kanso_raw": "午後から南西風強くなり苦戦。",
+      "anomaly": false
+    },
+    {
+      "ship": "ちがさき丸",
+      "area": "茅ヶ崎港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "アマダイ 0～2 匹 26～38 cm",
+      "fish_raw": "アマダイ",
+      "fish": [
+        "アマダイ"
+      ],
+      "count_range": {
+        "min": 0,
+        "max": 2,
+        "is_boat": false
+      },
+      "count_avg": 1,
+      "size_cm": {
+        "min": 26,
+        "max": 38
+      },
+      "weight_kg": null,
+      "point_place": "茅ヶ崎沖",
+      "point_depth": null,
+      "trip_no": 1,
+      "trip_comment": null,
+      "count_raw": "0～2 匹",
+      "size_raw": "26～38 cm",
+      "weight_raw": "",
+      "tokki_raw": "",
+      "point_raw": "茅ヶ崎沖",
+      "color_raw": null,
+      "kanso_raw": "",
+      "anomaly": false
+    },
+    {
+      "ship": "ちがさき丸",
+      "area": "茅ヶ崎港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "マダイ 0～2 匹  0.8～2.7 kg",
+      "fish_raw": "マダイ",
+      "fish": [
+        "マダイ"
+      ],
+      "count_range": {
+        "min": 0,
+        "max": 2,
+        "is_boat": false
+      },
+      "count_avg": 1,
+      "size_cm": null,
+      "weight_kg": {
+        "min": 0.8,
+        "max": 2.7
+      },
+      "point_place": null,
+      "point_depth": null,
+      "trip_no": 2,
+      "trip_comment": "タイ五目船。本日はたまにのアタリ拾い釣りでした。今日は早上がりが予想されたので展開早目で早々に深場に行きました。風が入れてきたので10時半早上がりでした。",
+      "count_raw": "0～2 匹",
+      "size_raw": "",
+      "weight_raw": "0.8～2.7 kg",
+      "tokki_raw": "",
+      "point_raw": "",
+      "color_raw": null,
+      "kanso_raw": "タイ五目船。本日はたまにのアタリ拾い釣りでした。今日は早上がりが予想されたので展開早目で早々に深場に行きました。風が入れてきたので10時半早上がりでした。",
+      "anomaly": false
+    },
+    {
+      "ship": "ちがさき丸",
+      "area": "茅ヶ崎港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "イサキ",
+      "fish_raw": "イサキ",
+      "fish": [
+        "イサキ"
+      ],
+      "count_range": null,
+      "count_avg": null,
+      "size_cm": null,
+      "weight_kg": null,
+      "point_place": null,
+      "point_depth": null,
+      "trip_no": 3,
+      "trip_comment": "LT五目船。本日の五目は前半は根回り、後半にアジを狙ってポイント回りました。根回りではイサキ、メジナ、ニザダイ、ハナダイ、ヘダイなど交じりで顔見れましたがどの魚もなかなかアタリは続かず…。アジ狙いでは反応はポロポロと拾えましたが、船下で足を止めず結局ぶっ込みで顔見たアジしか引っ掛かりませんでした。 またあちこちと探索してみないとですね",
+      "count_raw": "",
+      "size_raw": "",
+      "weight_raw": "",
+      "tokki_raw": "",
+      "point_raw": "",
+      "color_raw": null,
+      "kanso_raw": "LT五目船。本日の五目は前半は根回り、後半にアジを狙ってポイント回りました。根回りではイサキ、メジナ、ニザダイ、ハナダイ、ヘダイなど交じりで顔見れましたがどの魚もなかなかアタリは続かず…。アジ狙いでは反応はポロポロと拾えましたが、船下で足を止めず結局ぶっ込みで顔見たアジしか引っ掛かりませんでした。 またあちこちと探索してみないとですね",
+      "anomaly": false
+    },
+    {
+      "ship": "ちがさき丸",
+      "area": "茅ヶ崎港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "メジナ",
+      "fish_raw": "メジナ",
+      "fish": [
+        "メジナ"
+      ],
+      "count_range": null,
+      "count_avg": null,
+      "size_cm": null,
+      "weight_kg": null,
+      "point_place": null,
+      "point_depth": null,
+      "trip_no": 3,
+      "trip_comment": "LT五目船。本日の五目は前半は根回り、後半にアジを狙ってポイント回りました。根回りではイサキ、メジナ、ニザダイ、ハナダイ、ヘダイなど交じりで顔見れましたがどの魚もなかなかアタリは続かず…。アジ狙いでは反応はポロポロと拾えましたが、船下で足を止めず結局ぶっ込みで顔見たアジしか引っ掛かりませんでした。 またあちこちと探索してみないとですね",
+      "count_raw": "",
+      "size_raw": "",
+      "weight_raw": "",
+      "tokki_raw": "",
+      "point_raw": "",
+      "color_raw": null,
+      "kanso_raw": "LT五目船。本日の五目は前半は根回り、後半にアジを狙ってポイント回りました。根回りではイサキ、メジナ、ニザダイ、ハナダイ、ヘダイなど交じりで顔見れましたがどの魚もなかなかアタリは続かず…。アジ狙いでは反応はポロポロと拾えましたが、船下で足を止めず結局ぶっ込みで顔見たアジしか引っ掛かりませんでした。 またあちこちと探索してみないとですね",
+      "anomaly": false
+    },
+    {
+      "ship": "ちがさき丸",
+      "area": "茅ヶ崎港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "ニザダイ",
+      "fish_raw": "ニザダイ",
+      "fish": [
+        "不明"
+      ],
+      "count_range": null,
+      "count_avg": null,
+      "size_cm": null,
+      "weight_kg": null,
+      "point_place": null,
+      "point_depth": null,
+      "trip_no": 3,
+      "trip_comment": "LT五目船。本日の五目は前半は根回り、後半にアジを狙ってポイント回りました。根回りではイサキ、メジナ、ニザダイ、ハナダイ、ヘダイなど交じりで顔見れましたがどの魚もなかなかアタリは続かず…。アジ狙いでは反応はポロポロと拾えましたが、船下で足を止めず結局ぶっ込みで顔見たアジしか引っ掛かりませんでした。 またあちこちと探索してみないとですね",
+      "count_raw": "",
+      "size_raw": "",
+      "weight_raw": "",
+      "tokki_raw": "",
+      "point_raw": "",
+      "color_raw": null,
+      "kanso_raw": "LT五目船。本日の五目は前半は根回り、後半にアジを狙ってポイント回りました。根回りではイサキ、メジナ、ニザダイ、ハナダイ、ヘダイなど交じりで顔見れましたがどの魚もなかなかアタリは続かず…。アジ狙いでは反応はポロポロと拾えましたが、船下で足を止めず結局ぶっ込みで顔見たアジしか引っ掛かりませんでした。 またあちこちと探索してみないとですね",
+      "anomaly": false
+    },
+    {
+      "ship": "ちがさき丸",
+      "area": "茅ヶ崎港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "ハナダイ",
+      "fish_raw": "ハナダイ",
+      "fish": [
+        "ハナダイ"
+      ],
+      "count_range": null,
+      "count_avg": null,
+      "size_cm": null,
+      "weight_kg": null,
+      "point_place": null,
+      "point_depth": null,
+      "trip_no": 3,
+      "trip_comment": "LT五目船。本日の五目は前半は根回り、後半にアジを狙ってポイント回りました。根回りではイサキ、メジナ、ニザダイ、ハナダイ、ヘダイなど交じりで顔見れましたがどの魚もなかなかアタリは続かず…。アジ狙いでは反応はポロポロと拾えましたが、船下で足を止めず結局ぶっ込みで顔見たアジしか引っ掛かりませんでした。 またあちこちと探索してみないとですね",
+      "count_raw": "",
+      "size_raw": "",
+      "weight_raw": "",
+      "tokki_raw": "",
+      "point_raw": "",
+      "color_raw": null,
+      "kanso_raw": "LT五目船。本日の五目は前半は根回り、後半にアジを狙ってポイント回りました。根回りではイサキ、メジナ、ニザダイ、ハナダイ、ヘダイなど交じりで顔見れましたがどの魚もなかなかアタリは続かず…。アジ狙いでは反応はポロポロと拾えましたが、船下で足を止めず結局ぶっ込みで顔見たアジしか引っ掛かりませんでした。 またあちこちと探索してみないとですね",
+      "anomaly": false
+    },
+    {
+      "ship": "たいぞう丸",
+      "area": "葉山あぶずり港",
+      "date": "2026/12/03",
+      "month": 12,
+      "is_cancellation": true,
+      "reason_text": "定休日。 Tweet シェア",
+      "fish": [],
+      "catch_raw": "",
+      "count_range": null,
+      "count_avg": null,
+      "size_cm": null,
+      "weight_kg": null,
+      "point_place": null,
+      "point_depth": null,
+      "anomaly": false
+    },
+    {
+      "ship": "さえむ丸",
+      "area": "金谷港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "アオリイカ 0～3 匹 船中 7匹  0.4～1.5 kg",
+      "fish_raw": "アオリイカ",
+      "fish": [
+        "アオリイカ"
+      ],
+      "count_range": {
+        "min": 0,
+        "max": 3,
+        "is_boat": true
+      },
+      "count_avg": 1,
+      "size_cm": null,
+      "weight_kg": {
+        "min": 0.4,
+        "max": 1.5
+      },
+      "point_place": null,
+      "point_depth": null,
+      "trip_no": 1,
+      "trip_comment": "ティップラン。アオリイカは大型交じりに良型揃いで頭3匹に2番手2匹に3番手1匹が2人で乗り好調です!バラシがありました。",
+      "count_raw": "0～3 匹 船中 7匹",
+      "size_raw": "",
+      "weight_raw": "0.4～1.5 kg",
+      "tokki_raw": "",
+      "point_raw": "",
+      "suion_raw": "17.3℃",
+      "suishoku_raw": "澄む",
+      "color_raw": "【水色】澄む 【水温】17.3℃",
+      "kanso_raw": "ティップラン。アオリイカは大型交じりに良型揃いで頭3匹に2番手2匹に3番手1匹が2人で乗り好調です!バラシがありました。",
+      "anomaly": false
+    },
+    {
+      "ship": "さえむ丸",
+      "area": "金谷港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "モンゴウイカ 船中 2匹  1.8～2 kg",
+      "fish_raw": "モンゴウイカ",
+      "fish": [
+        "モンゴウイカ"
+      ],
+      "count_range": {
+        "min": 2,
+        "max": 2,
+        "is_boat": true
+      },
+      "count_avg": 2,
+      "size_cm": null,
+      "weight_kg": {
+        "min": 1.8,
+        "max": 2.0
+      },
+      "point_place": null,
+      "point_depth": null,
+      "trip_no": 1,
+      "trip_comment": "ティップラン。アオリイカは大型交じりに良型揃いで頭3匹に2番手2匹に3番手1匹が2人で乗り好調です!バラシがありました。",
+      "count_raw": "船中 2匹",
+      "size_raw": "",
+      "weight_raw": "1.8～2 kg",
+      "tokki_raw": "",
+      "point_raw": "",
+      "suion_raw": "17.3℃",
+      "suishoku_raw": "澄む",
+      "color_raw": "【水色】澄む 【水温】17.3℃",
+      "kanso_raw": "ティップラン。アオリイカは大型交じりに良型揃いで頭3匹に2番手2匹に3番手1匹が2人で乗り好調です!バラシがありました。",
+      "anomaly": false
+    },
+    {
+      "ship": "光進丸",
+      "area": "金谷港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "アジ 2～29 匹 25～38 cm",
+      "fish_raw": "アジ",
+      "fish": [
+        "アジ"
+      ],
+      "count_range": {
+        "min": 2,
+        "max": 29,
+        "is_boat": false
+      },
+      "count_avg": 15,
+      "size_cm": {
+        "min": 25,
+        "max": 38
+      },
+      "weight_kg": null,
+      "point_place": "金谷沖",
+      "point_depth": null,
+      "trip_no": 1,
+      "trip_comment": "黄金アジ船。良型メインポツポツと遊べた1日でした。",
+      "count_raw": "2～29 匹",
+      "size_raw": "25～38 cm",
+      "weight_raw": "",
+      "tokki_raw": "黄金アジ",
+      "point_raw": "金谷沖",
+      "color_raw": null,
+      "kanso_raw": "黄金アジ船。良型メインポツポツと遊べた1日でした。",
+      "anomaly": false
+    },
+    {
+      "ship": "光進丸",
+      "area": "金谷港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "カワハギ 5～19 匹 16～28 cm",
+      "fish_raw": "カワハギ",
+      "fish": [
+        "カワハギ"
+      ],
+      "count_range": {
+        "min": 5,
+        "max": 19,
+        "is_boat": false
+      },
+      "count_avg": 12,
+      "size_cm": {
+        "min": 16,
+        "max": 28
+      },
+      "weight_kg": null,
+      "point_place": "金谷沖",
+      "point_depth": null,
+      "trip_no": 2,
+      "trip_comment": "カワハギ船。連日港前からジャングル周辺に竹岡沖まで良型多数で喰い順調でした。",
+      "count_raw": "5～19 匹",
+      "size_raw": "16～28 cm",
+      "weight_raw": "",
+      "tokki_raw": "",
+      "point_raw": "金谷沖",
+      "color_raw": null,
+      "kanso_raw": "カワハギ船。連日港前からジャングル周辺に竹岡沖まで良型多数で喰い順調でした。",
+      "anomaly": false
+    },
+    {
+      "ship": "勘次郎丸",
+      "area": "金谷港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "アジ 16～25 匹 25～40 cm",
+      "fish_raw": "アジ",
+      "fish": [
+        "アジ"
+      ],
+      "count_range": {
+        "min": 16,
+        "max": 25,
+        "is_boat": false
+      },
+      "count_avg": 20,
+      "size_cm": {
+        "min": 25,
+        "max": 40
+      },
+      "weight_kg": null,
+      "point_place": "金谷沖",
+      "point_depth": "50～80m",
+      "trip_no": 1,
+      "trip_comment": "今日も深場からでした。型揃いで大型交じりでした。型が良いのでまずまずでした。",
+      "count_raw": "16～25 匹",
+      "size_raw": "25～40 cm",
+      "weight_raw": "",
+      "tokki_raw": "金アジ",
+      "point_raw": "金谷沖水深50～80m",
+      "color_raw": null,
+      "kanso_raw": "今日も深場からでした。型揃いで大型交じりでした。型が良いのでまずまずでした。",
+      "anomaly": false
+    },
+    {
+      "ship": "春盛丸",
+      "area": "長井漆山港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "ヤリイカ 5～15 匹 23～40 cm",
+      "fish_raw": "ヤリイカ",
+      "fish": [
+        "ヤリイカ"
+      ],
+      "count_range": {
+        "min": 5,
+        "max": 15,
+        "is_boat": false
+      },
+      "count_avg": 10,
+      "size_cm": {
+        "min": 23,
+        "max": 40
+      },
+      "weight_kg": null,
+      "point_place": null,
+      "point_depth": null,
+      "trip_no": 1,
+      "trip_comment": "朝方釣れました。後半は波が高くなりバラシが多い。",
+      "count_raw": "5～15 匹",
+      "size_raw": "23～40 cm",
+      "weight_raw": "",
+      "tokki_raw": "",
+      "point_raw": "",
+      "color_raw": "【波】高い",
+      "kanso_raw": "朝方釣れました。後半は波が高くなりバラシが多い。",
+      "anomaly": false
+    },
+    {
+      "ship": "こなや丸",
+      "area": "長浦",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "サゴシ・サワラ 0～1 匹 船中 3匹 75～89 cm",
+      "fish_raw": "サゴシ・サワラ",
+      "fish": [
+        "サワラ"
+      ],
+      "count_range": {
+        "min": 0,
+        "max": 1,
+        "is_boat": true
+      },
+      "count_avg": 0,
+      "size_cm": {
+        "min": 75,
+        "max": 89
+      },
+      "weight_kg": null,
+      "point_place": null,
+      "point_depth": null,
+      "trip_no": 1,
+      "trip_comment": "ルアー五目。イナダは0匹。今日もこの時期としては海水温度は高めで、その影響なのか前半はサゴシやイナダのアタリが無く特に厳しく、やっとキャッチ出来たのはお昼過ぎでした。最後までサゴシクラスのアタリは有りませんでした。水面近くでバレてしまったり、抜き上げ失敗でバレてしまったりと残念でしたが、キャッチ出来た3匹は70cmアップのサワラだけでした。",
+      "count_raw": "0～1 匹 船中 3匹",
+      "size_raw": "75～89 cm",
+      "weight_raw": "",
+      "tokki_raw": "",
+      "point_raw": "",
+      "suion_raw": "17.7℃",
+      "suishoku_raw": "",
+      "color_raw": "【水温】17.7℃",
+      "kanso_raw": "ルアー五目。イナダは0匹。今日もこの時期としては海水温度は高めで、その影響なのか前半はサゴシやイナダのアタリが無く特に厳しく、やっとキャッチ出来たのはお昼過ぎでした。最後までサゴシクラスのアタリは有りませんでした。水面近くでバレてしまったり、抜き上げ失敗でバレてしまったりと残念でしたが、キャッチ出来た3匹は70cmアップのサワラだけでした。",
+      "anomaly": false
+    },
+    {
+      "ship": "こなや丸",
+      "area": "長浦",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "タチウオ 船中 2匹",
+      "fish_raw": "タチウオ",
+      "fish": [
+        "タチウオ"
+      ],
+      "count_range": {
+        "min": 2,
+        "max": 2,
+        "is_boat": true
+      },
+      "count_avg": 2,
+      "size_cm": null,
+      "weight_kg": null,
+      "point_place": null,
+      "point_depth": null,
+      "trip_no": 1,
+      "trip_comment": "ルアー五目。イナダは0匹。今日もこの時期としては海水温度は高めで、その影響なのか前半はサゴシやイナダのアタリが無く特に厳しく、やっとキャッチ出来たのはお昼過ぎでした。最後までサゴシクラスのアタリは有りませんでした。水面近くでバレてしまったり、抜き上げ失敗でバレてしまったりと残念でしたが、キャッチ出来た3匹は70cmアップのサワラだけでした。",
+      "count_raw": "船中 2匹",
+      "size_raw": "",
+      "weight_raw": "",
+      "tokki_raw": "",
+      "point_raw": "",
+      "suion_raw": "17.7℃",
+      "suishoku_raw": "",
+      "color_raw": "【水温】17.7℃",
+      "kanso_raw": "ルアー五目。イナダは0匹。今日もこの時期としては海水温度は高めで、その影響なのか前半はサゴシやイナダのアタリが無く特に厳しく、やっとキャッチ出来たのはお昼過ぎでした。最後までサゴシクラスのアタリは有りませんでした。水面近くでバレてしまったり、抜き上げ失敗でバレてしまったりと残念でしたが、キャッチ出来た3匹は70cmアップのサワラだけでした。",
+      "anomaly": false
+    },
+    {
+      "ship": "こなや丸",
+      "area": "長浦",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "ワラサ 船中 1匹",
+      "fish_raw": "ワラサ",
+      "fish": [
+        "ワラサ"
+      ],
+      "count_range": {
+        "min": 1,
+        "max": 1,
+        "is_boat": true
+      },
+      "count_avg": 1,
+      "size_cm": null,
+      "weight_kg": null,
+      "point_place": null,
+      "point_depth": null,
+      "trip_no": 1,
+      "trip_comment": "ルアー五目。イナダは0匹。今日もこの時期としては海水温度は高めで、その影響なのか前半はサゴシやイナダのアタリが無く特に厳しく、やっとキャッチ出来たのはお昼過ぎでした。最後までサゴシクラスのアタリは有りませんでした。水面近くでバレてしまったり、抜き上げ失敗でバレてしまったりと残念でしたが、キャッチ出来た3匹は70cmアップのサワラだけでした。",
+      "count_raw": "船中 1匹",
+      "size_raw": "",
+      "weight_raw": "",
+      "tokki_raw": "",
+      "point_raw": "",
+      "suion_raw": "17.7℃",
+      "suishoku_raw": "",
+      "color_raw": "【水温】17.7℃",
+      "kanso_raw": "ルアー五目。イナダは0匹。今日もこの時期としては海水温度は高めで、その影響なのか前半はサゴシやイナダのアタリが無く特に厳しく、やっとキャッチ出来たのはお昼過ぎでした。最後までサゴシクラスのアタリは有りませんでした。水面近くでバレてしまったり、抜き上げ失敗でバレてしまったりと残念でしたが、キャッチ出来た3匹は70cmアップのサワラだけでした。",
+      "anomaly": false
+    },
+    {
+      "ship": "三次郎丸",
+      "area": "飯岡港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "マダイ 1～5 匹  0.5～1.2 kg",
       "fish_raw": "マダイ",
       "fish": [
         "マダイ"
       ],
       "count_range": {
         "min": 1,
-        "max": 13,
+        "max": 5,
+        "is_boat": false
+      },
+      "count_avg": 3,
+      "size_cm": null,
+      "weight_kg": {
+        "min": 0.5,
+        "max": 1.2
+      },
+      "point_place": "飯岡沖",
+      "point_depth": "20m",
+      "trip_no": 1,
+      "trip_comment": "タイラバ釣り。他にサワラ・ハナダイ・ホウボウ。",
+      "count_raw": "1～5 匹",
+      "size_raw": "",
+      "weight_raw": "0.5～1.2 kg",
+      "tokki_raw": "",
+      "point_raw": "飯岡沖水深20m",
+      "suion_raw": "17℃",
+      "suishoku_raw": "薄濁り",
+      "color_raw": "【波】ナギ 【水色】薄濁り 【水温】17℃",
+      "kanso_raw": "タイラバ釣り。他にサワラ・ハナダイ・ホウボウ。",
+      "anomaly": false
+    },
+    {
+      "ship": "幸丸",
+      "area": "飯岡港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "マダイ 0～15 匹  0.3～4.1 kg",
+      "fish_raw": "マダイ",
+      "fish": [
+        "マダイ"
+      ],
+      "count_range": {
+        "min": 0,
+        "max": 15,
         "is_boat": false
       },
       "count_avg": 7,
       "size_cm": null,
       "weight_kg": {
         "min": 0.3,
-        "max": 0.8
+        "max": 4.1
       },
       "point_place": null,
-      "point_depth": null,
+      "point_depth": "20～30m",
       "trip_no": 1,
-      "trip_comment": "午前の釣果。一つテンヤでのマダイ釣りです。前回出船時、好調だったポイントがチャリコだらけになってしまい、まともに型が見られず不発…早々に見切りをつけ大移動しました。移動後は、パターンを掴めた方はコンスタントに釣り上げることができ好調!!波、風あり釣り辛い釣況だったが、本命オデコ無く皆さんお土産になりました。他にハナダイ・ヒラメ・カサゴ・イナダ・マハタ・アオハタ・カワハギ。",
-      "count_raw": "1～13 匹",
+      "trip_comment": "午前船の釣果。他にイシダイ・ウマヅラハギ・カサゴ・カワハギ・ガンゾウビラメ・クエ・ハナダイ・マハタ。今日は終日ポツリポツリな上がりでしたが流す度に型は見れ、お土産になりました。また終盤にビッグヒットあり、4.1kgの大ダイGET!残念ながら1人0匹となってしまいましたが、また次回リベンジしてみてください。",
+      "count_raw": "0～15 匹",
       "size_raw": "",
-      "weight_raw": "0.3～0.8 kg",
+      "weight_raw": "0.3～4.1 kg",
       "tokki_raw": "",
-      "point_raw": "",
-      "color_raw": "【波】やや高い",
-      "kanso_raw": "午前の釣果。一つテンヤでのマダイ釣りです。前回出船時、好調だったポイントがチャリコだらけになってしまい、まともに型が見られず不発…早々に見切りをつけ大移動しました。移動後は、パターンを掴めた方はコンスタントに釣り上げることができ好調!!波、風あり釣り辛い釣況だったが、本命オデコ無く皆さんお土産になりました。他にハナダイ・ヒラメ・カサゴ・イナダ・マハタ・アオハタ・カワハギ。",
+      "point_raw": "水深20～30m",
+      "suion_raw": "15.7～17.8℃",
+      "suishoku_raw": "",
+      "color_raw": "【水温】15.7～17.8℃",
+      "kanso_raw": "午前船の釣果。他にイシダイ・ウマヅラハギ・カサゴ・カワハギ・ガンゾウビラメ・クエ・ハナダイ・マハタ。今日は終日ポツリポツリな上がりでしたが流す度に型は見れ、お土産になりました。また終盤にビッグヒットあり、4.1kgの大ダイGET!残念ながら1人0匹となってしまいましたが、また次回リベンジしてみてください。",
       "anomaly": false
     },
     {
-      "ship": "幸栄丸",
-      "area": "鹿島港",
-      "date": "2026/12/02",
+      "ship": "幸丸",
+      "area": "飯岡港",
+      "date": "2026/12/03",
       "month": 12,
-      "catch_raw": "ヒラメ 2～10 匹  0.3～1.6 kg",
+      "catch_raw": "ヒラメ 2～7 匹  0.4～2.7 kg",
       "fish_raw": "ヒラメ",
       "fish": [
         "ヒラメ"
       ],
       "count_range": {
         "min": 2,
-        "max": 10,
+        "max": 7,
         "is_boat": false
       },
-      "count_avg": 6,
+      "count_avg": 4,
+      "size_cm": null,
+      "weight_kg": {
+        "min": 0.4,
+        "max": 2.7
+      },
+      "point_place": null,
+      "point_depth": "15m",
+      "trip_no": 2,
+      "trip_comment": "午前船の釣果。他にマゴチ。今日は流れ緩く苦戦しました。それでも良いところに入るとパタパタと釣れてなんとか全員GET出来ました。",
+      "count_raw": "2～7 匹",
+      "size_raw": "",
+      "weight_raw": "0.4～2.7 kg",
+      "tokki_raw": "",
+      "point_raw": "水深15m",
+      "suion_raw": "15.7～17.8℃",
+      "suishoku_raw": "",
+      "color_raw": "【水温】15.7～17.8℃",
+      "kanso_raw": "午前船の釣果。他にマゴチ。今日は流れ緩く苦戦しました。それでも良いところに入るとパタパタと釣れてなんとか全員GET出来ました。",
+      "anomaly": false
+    },
+    {
+      "ship": "幸丸",
+      "area": "飯岡港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "ヒラメ 0～5 匹  0.3～2.6 kg",
+      "fish_raw": "ヒラメ",
+      "fish": [
+        "ヒラメ"
+      ],
+      "count_range": {
+        "min": 0,
+        "max": 5,
+        "is_boat": false
+      },
+      "count_avg": 2,
       "size_cm": null,
       "weight_kg": {
         "min": 0.3,
-        "max": 1.6
+        "max": 2.6
+      },
+      "point_place": null,
+      "point_depth": "15m",
+      "trip_no": 3,
+      "trip_comment": "午前船の釣果。他にオオニベ・クロメバル。流れ悪く、アタリあるが食い込み悪くイマイチでした。",
+      "count_raw": "0～5 匹",
+      "size_raw": "",
+      "weight_raw": "0.3～2.6 kg",
+      "tokki_raw": "",
+      "point_raw": "水深15m",
+      "suion_raw": "15.7～17.8℃",
+      "suishoku_raw": "",
+      "color_raw": "【水温】15.7～17.8℃",
+      "kanso_raw": "午前船の釣果。他にオオニベ・クロメバル。流れ悪く、アタリあるが食い込み悪くイマイチでした。",
+      "anomaly": false
+    },
+    {
+      "ship": "幸丸",
+      "area": "飯岡港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "ヒラメ 1～4 匹  0.3～4.1 kg",
+      "fish_raw": "ヒラメ",
+      "fish": [
+        "ヒラメ"
+      ],
+      "count_range": {
+        "min": 1,
+        "max": 4,
+        "is_boat": false
+      },
+      "count_avg": 2,
+      "size_cm": null,
+      "weight_kg": {
+        "min": 0.3,
+        "max": 4.1
+      },
+      "point_place": null,
+      "point_depth": "10m",
+      "trip_no": 4,
+      "trip_comment": "仕立・午前船の釣果。今日は仕立船で出船しました。不慣れな方が多かったのか、アタリはあるものの惜しくもバラシてしまう場面もありました。それでも見事、全員安打を達成できたので良かったです!中盤には4.1kgの良型ヒラメも上がり良かったです。",
+      "count_raw": "1～4 匹",
+      "size_raw": "",
+      "weight_raw": "0.3～4.1 kg",
+      "tokki_raw": "",
+      "point_raw": "水深10m",
+      "suion_raw": "15.7～17.8℃",
+      "suishoku_raw": "",
+      "color_raw": "【水温】15.7～17.8℃",
+      "kanso_raw": "仕立・午前船の釣果。今日は仕立船で出船しました。不慣れな方が多かったのか、アタリはあるものの惜しくもバラシてしまう場面もありました。それでも見事、全員安打を達成できたので良かったです!中盤には4.1kgの良型ヒラメも上がり良かったです。",
+      "anomaly": false
+    },
+    {
+      "ship": "幸丸",
+      "area": "飯岡港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "マダイ 0～2 匹  0.2～0.5 kg",
+      "fish_raw": "マダイ",
+      "fish": [
+        "マダイ"
+      ],
+      "count_range": {
+        "min": 0,
+        "max": 2,
+        "is_boat": false
+      },
+      "count_avg": 1,
+      "size_cm": null,
+      "weight_kg": {
+        "min": 0.2,
+        "max": 0.5
       },
       "point_place": null,
       "point_depth": null,
-      "trip_no": 1,
-      "trip_comment": "全面解禁!潮流れ程よくヒラメの活性高く好調!海ナギもよく1日好調でした!今後も期待大です!",
-      "count_raw": "2～10 匹",
+      "trip_no": 5,
+      "trip_comment": "仕立・午前船の釣果。他にイナダ・ウマヅラハギ・カサゴ・ハナダイ。ヒラメ～マダイのリレー仕立。深場はやめて～との事だったのでご希望で浅場を狙いました。今日はイワシがでっかく難易度高めでしたが、アタリは多く楽しめました。終盤にマダイを狙いましたが、反応あってもアタリ少なく厳しかったです。今年も沢山仕立頂きありがとうございました。また次回宜しくお願いします。",
+      "count_raw": "0～2 匹",
       "size_raw": "",
-      "weight_raw": "0.3～1.6 kg",
+      "weight_raw": "0.2～0.5 kg",
       "tokki_raw": "",
       "point_raw": "",
-      "suion_raw": "15℃",
-      "suishoku_raw": "薄濁り",
-      "color_raw": "【波】ナギ 【水色】薄濁り 【水温】15℃",
-      "kanso_raw": "全面解禁!潮流れ程よくヒラメの活性高く好調!海ナギもよく1日好調でした!今後も期待大です!",
+      "suion_raw": "15.7～17.8℃",
+      "suishoku_raw": "",
+      "color_raw": "【水温】15.7～17.8℃",
+      "kanso_raw": "仕立・午前船の釣果。他にイナダ・ウマヅラハギ・カサゴ・ハナダイ。ヒラメ～マダイのリレー仕立。深場はやめて～との事だったのでご希望で浅場を狙いました。今日はイワシがでっかく難易度高めでしたが、アタリは多く楽しめました。終盤にマダイを狙いましたが、反応あってもアタリ少なく厳しかったです。今年も沢山仕立頂きありがとうございました。また次回宜しくお願いします。",
+      "anomaly": false
+    },
+    {
+      "ship": "大春丸",
+      "area": "鹿島港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "ヒラメ 1～8 匹  0.5～3.2 kg",
+      "fish_raw": "ヒラメ",
+      "fish": [
+        "ヒラメ"
+      ],
+      "count_range": {
+        "min": 1,
+        "max": 8,
+        "is_boat": false
+      },
+      "count_avg": 4,
+      "size_cm": null,
+      "weight_kg": {
+        "min": 0.5,
+        "max": 3.2
+      },
+      "point_place": "鹿島沖",
+      "point_depth": "30m前後",
+      "trip_no": 1,
+      "trip_comment": "ヒラメ船。竿頭2人。前半のポイントでは小ぶりでもポツポツ掛かりお土産ができ、中盤から良型を狙いポイント移動…。良型も掛かりオデコなしで終了できました。他に大型ソイ・メバル・カサゴ・イナダなどでした。",
+      "count_raw": "1～8 匹",
+      "size_raw": "",
+      "weight_raw": "0.5～3.2 kg",
+      "tokki_raw": "",
+      "point_raw": "鹿島沖水深30m前後",
+      "color_raw": null,
+      "kanso_raw": "ヒラメ船。竿頭2人。前半のポイントでは小ぶりでもポツポツ掛かりお土産ができ、中盤から良型を狙いポイント移動…。良型も掛かりオデコなしで終了できました。他に大型ソイ・メバル・カサゴ・イナダなどでした。",
       "anomaly": false
     },
     {
       "ship": "幸栄丸",
       "area": "鹿島港",
-      "date": "2026/12/02",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "ヒラメ 1～10 匹  0.3～3.3 kg",
+      "fish_raw": "ヒラメ",
+      "fish": [
+        "ヒラメ"
+      ],
+      "count_range": {
+        "min": 1,
+        "max": 10,
+        "is_boat": false
+      },
+      "count_avg": 5,
+      "size_cm": null,
+      "weight_kg": {
+        "min": 0.3,
+        "max": 3.3
+      },
+      "point_place": null,
+      "point_depth": null,
+      "trip_no": 1,
+      "trip_comment": "今日は朝から潮流れ程良くヒラメの活性高く好調!海ナギも良く1日好調でした!今後も期待大です!",
+      "count_raw": "1～10 匹",
+      "size_raw": "",
+      "weight_raw": "0.3～3.3 kg",
+      "tokki_raw": "",
+      "point_raw": "",
+      "suion_raw": "15℃",
+      "suishoku_raw": "薄濁り",
+      "color_raw": "【波】ナギ 【水色】薄濁り 【水温】15℃",
+      "kanso_raw": "今日は朝から潮流れ程良くヒラメの活性高く好調!海ナギも良く1日好調でした!今後も期待大です!",
+      "anomaly": false
+    },
+    {
+      "ship": "幸栄丸",
+      "area": "鹿島港",
+      "date": "2026/12/03",
       "month": 12,
       "catch_raw": "マダコ 0～6 匹  0.3～3.5 kg",
       "fish_raw": "マダコ",
@@ -398,42 +2368,71 @@
       "anomaly": false
     },
     {
-      "ship": "幸栄丸",
-      "area": "鹿島港",
-      "date": "2026/12/02",
+      "ship": "大洗丸",
+      "area": "大洗港",
+      "date": "2026/12/03",
       "month": 12,
-      "catch_raw": "マダイ 0～3 匹  0.3～1 kg",
-      "fish_raw": "マダイ",
+      "catch_raw": "ヒラメ 3～18 匹  0.3～4.8 kg",
+      "fish_raw": "ヒラメ",
       "fish": [
-        "マダイ"
+        "ヒラメ"
       ],
       "count_range": {
-        "min": 0,
-        "max": 3,
+        "min": 3,
+        "max": 18,
         "is_boat": false
       },
-      "count_avg": 1,
+      "count_avg": 10,
       "size_cm": null,
       "weight_kg": {
         "min": 0.3,
-        "max": 1.0
+        "max": 4.8
       },
       "point_place": null,
       "point_depth": null,
-      "trip_no": 3,
-      "trip_comment": null,
-      "count_raw": "0～3 匹",
+      "trip_no": 1,
+      "trip_comment": "ヒラメ釣り。濃い群れに乗せ、上手い釣人手際良く、間断なく釣る!!4.8kgの特ビラメはじめワラサ釣れてますから早めの釣行を!!他にトラフグ・マゴチ。",
+      "count_raw": "3～18 匹",
       "size_raw": "",
-      "weight_raw": "0.3～1 kg",
+      "weight_raw": "0.3～4.8 kg",
       "tokki_raw": "",
       "point_raw": "",
-      "suion_raw": "15℃",
-      "suishoku_raw": "薄濁り",
-      "color_raw": "【波】ナギ 【水色】薄濁り 【水温】15℃",
-      "kanso_raw": "",
+      "color_raw": null,
+      "kanso_raw": "ヒラメ釣り。濃い群れに乗せ、上手い釣人手際良く、間断なく釣る!!4.8kgの特ビラメはじめワラサ釣れてますから早めの釣行を!!他にトラフグ・マゴチ。",
+      "anomaly": true
+    },
+    {
+      "ship": "大洗丸",
+      "area": "大洗港",
+      "date": "2026/12/03",
+      "month": 12,
+      "catch_raw": "ワラサ 船中 5匹",
+      "fish_raw": "ワラサ",
+      "fish": [
+        "ワラサ"
+      ],
+      "count_range": {
+        "min": 5,
+        "max": 5,
+        "is_boat": true
+      },
+      "count_avg": 5,
+      "size_cm": null,
+      "weight_kg": null,
+      "point_place": null,
+      "point_depth": null,
+      "trip_no": 1,
+      "trip_comment": "ヒラメ釣り。濃い群れに乗せ、上手い釣人手際良く、間断なく釣る!!4.8kgの特ビラメはじめワラサ釣れてますから早めの釣行を!!他にトラフグ・マゴチ。",
+      "count_raw": "船中 5匹",
+      "size_raw": "",
+      "weight_raw": "",
+      "tokki_raw": "",
+      "point_raw": "",
+      "color_raw": null,
+      "kanso_raw": "ヒラメ釣り。濃い群れに乗せ、上手い釣人手際良く、間断なく釣る!!4.8kgの特ビラメはじめワラサ釣れてますから早めの釣行を!!他にトラフグ・マゴチ。",
       "anomaly": false
     }
   ],
-  "_all_count": 950,
+  "_all_count": 959,
   "_today_only": true
 }
